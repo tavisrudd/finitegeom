@@ -130,6 +130,7 @@ roots = [
   "RelativeConicArcs.AMELU.DiagonalTensor",
   "RelativeConicArcs.AMELU.DiagonalTensorEquiv",
   "RelativeConicArcs.AMELU.Dictionary",
+  "RelativeConicArcs.AMELU.EncodedPhaseResidual",
   "RelativeConicArcs.AMELU.EncoderTransversal",
   "RelativeConicArcs.AMELU.ExtensionFieldPencil",
   "RelativeConicArcs.AMELU.FourCopyContraction",

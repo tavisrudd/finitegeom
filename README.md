@@ -21,6 +21,11 @@ record each gate, its terminal declarations, and expected axiom sets;
 
 - `trust/` contains the claim boundaries, terminal ledgers, and reproducible
   axiom audit.
+- `trust/manifests/ame_lu.json` content-addresses the stabilizer-AME rigidity
+  boundary: the stabilizer dictionary and exact shortening, the arbitrary-arity
+  diagonal-axis theorem, the transition atlases and intertwining criterion, the
+  local-unitary to local-Clifford rigidity terminal, and the equal-phase MDS--CSS
+  specialization.  Every terminal in it is a kernel proof.
 - `trust/manifests/mds_css_transversal_groups.json` records the diagonal
   isoduality boundary: the multiplier line and nullity test, the exact
   fixed-party transversal logical group it selects, the admitted-pencil

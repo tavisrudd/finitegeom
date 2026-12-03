@@ -15,6 +15,7 @@ owns = [
   "RelativeConicArcs.AMELU.DiagonalTensor",
   "RelativeConicArcs.AMELU.DiagonalTensorEquiv",
   "RelativeConicArcs.AMELU.Dictionary",
+  "RelativeConicArcs.AMELU.EncodedPhaseResidual",
   "RelativeConicArcs.AMELU.EncoderTransversal",
   "RelativeConicArcs.AMELU.ExtensionFieldPencil",
   "RelativeConicArcs.AMELU.FourCopyContraction",
@@ -216,10 +217,12 @@ terminals = [
   "RelativeConicArcs.AMELU.map_pencilZ",
   "RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset",
   "RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor",
+  "RelativeConicArcs.AMELU.norm_phaseResidual_le_generator",
   "RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero",
   "RelativeConicArcs.AMELU.not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences",
   "RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear",
   "RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality",
+  "RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram",
   "RelativeConicArcs.AMELU.pauliSymplecticToDual_injective",
   "RelativeConicArcs.AMELU.pencilFrameRatio_crossDifference",
   "RelativeConicArcs.AMELU.pencilFrameRatio_eq_iff",
@@ -245,6 +248,7 @@ terminals = [
   "RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors",
   "RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z",
   "RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial",
+  "RelativeConicArcs.AMELU.singularValue_leakage_sandwich",
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear",
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_self",
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock",
@@ -950,6 +954,11 @@ gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
 expected_axioms = ["Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.AMELU.norm_phaseResidual_le_generator"
+gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero"
 gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
@@ -968,6 +977,11 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 declaration = "RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality"
 gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
 expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram"
+gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.pauliSymplecticToDual_injective"
@@ -1093,6 +1107,11 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 declaration = "RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial"
 gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
 expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.singularValue_leakage_sandwich"
+gates = ["RelativeConicArcs.Gates.AMELUAggregate"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear"

@@ -26,6 +26,7 @@
     "Mathlib.Algebra.Polynomial.Roots",
     "Mathlib.Algebra.Ring.Parity",
     "Mathlib.Analysis.Asymptotics.Defs",
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
     "Mathlib.Analysis.Calculus.Deriv.Add",
     "Mathlib.Analysis.Calculus.Deriv.Basic",
     "Mathlib.Analysis.Calculus.Deriv.Mul",
@@ -36,6 +37,7 @@
     "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
     "Mathlib.Analysis.SpecialFunctions.Pow.Real",
     "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
     "Mathlib.Combinatorics.Configuration",
     "Mathlib.Combinatorics.SimpleGraph.Clique",
     "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
@@ -155,7 +157,7 @@
     "Mathlib.Topology.Irreducible",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 377,
+  "module_count": 378,
   "roots": [
     "CapGame.Affine",
     "ProjectiveCap.Binary",
@@ -535,6 +537,12 @@
       "module": "RelativeConicArcs.AMELU.Dictionary",
       "path": "RelativeConicArcs/AMELU/Dictionary.lean",
       "sha256": "67292ca7f120da8751879dae958c430d8eeab803549e0fb0b865abe41fa0f8dc"
+    },
+    {
+      "bytes": 4162,
+      "module": "RelativeConicArcs.AMELU.EncodedPhaseResidual",
+      "path": "RelativeConicArcs/AMELU/EncodedPhaseResidual.lean",
+      "sha256": "3e7bdf7757a90efcf908a2d914f4b2d2897e57c6cc551bad49a9316f7babcfca"
     },
     {
       "bytes": 33304,
@@ -1299,10 +1307,10 @@
       "sha256": "db04687e7e35fe0d0c8d08add45826d6581967282d687df4223b973cfb53e805"
     },
     {
-      "bytes": 3856,
+      "bytes": 4078,
       "module": "RelativeConicArcs.Gates.AMELUAggregate",
       "path": "RelativeConicArcs/Gates/AMELUAggregate.lean",
-      "sha256": "6bba1603e94072a6e3e43b4b70764bc2a5c31be497d97254151c5424bf30ce18"
+      "sha256": "6302feee6b85b0f487de3361b2e2f3bc796cb6b29240cfd9e905e6872a0584d1"
     },
     {
       "bytes": 11394,

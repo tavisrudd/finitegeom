@@ -7,7 +7,8 @@ This audit prints the axioms of every terminal exported with this boundary: the
 stabilizer dictionary and shortening statements, the diagonal-axis theorem, the
 transition and atlas structure, the intertwining criterion, the local-unitary to
 local-Clifford rigidity terminal, the equal-phase MDS--CSS specialization, the
-holonomy reductions, and projective Clifford finiteness.
+holonomy reductions, projective Clifford finiteness, and the leakage and
+encoded phase displacement estimates.
 -/
 
 #print axioms GroupExtension.Splitting.existsUnique_inl_mul_splitting
@@ -147,10 +148,12 @@ holonomy reductions, and projective Clifford finiteness.
 #print axioms RelativeConicArcs.AMELU.map_pencilZ
 #print axioms RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset
 #print axioms RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor
+#print axioms RelativeConicArcs.AMELU.norm_phaseResidual_le_generator
 #print axioms RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero
 #print axioms RelativeConicArcs.AMELU.not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences
 #print axioms RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear
 #print axioms RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality
+#print axioms RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram
 #print axioms RelativeConicArcs.AMELU.pauliSymplecticToDual_injective
 #print axioms RelativeConicArcs.AMELU.pencilFrameRatio_crossDifference
 #print axioms RelativeConicArcs.AMELU.pencilFrameRatio_eq_iff
@@ -176,6 +179,7 @@ holonomy reductions, and projective Clifford finiteness.
 #print axioms RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors
 #print axioms RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z
 #print axioms RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial
+#print axioms RelativeConicArcs.AMELU.singularValue_leakage_sandwich
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_self
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock

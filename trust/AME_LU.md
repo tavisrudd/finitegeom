@@ -10,7 +10,9 @@ local-unitary to local-Clifford terminal over an explicit marginal Weyl
 expansion, the unconditional equal-phase MDS--CSS specialization, holonomy
 reductions for normal and arbitrary subgroups, projective Clifford finiteness,
 and the associated product-unitary topological groups and scalar-phase
-quotients.
+quotients. The quantitative results include the singular-value comparison of
+average leakage with Choi defect and the phase displacement estimate on an
+encoding.
 
 The exact project-local closure is rooted at
 `RelativeConicArcs.Gates.AMELUAggregate`
@@ -26,6 +28,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.DiagonalTensor`
 - `RelativeConicArcs.AMELU.DiagonalTensorEquiv`
 - `RelativeConicArcs.AMELU.Dictionary`
+- `RelativeConicArcs.AMELU.EncodedPhaseResidual`
 - `RelativeConicArcs.AMELU.EncoderTransversal`
 - `RelativeConicArcs.AMELU.ExtensionFieldPencil`
 - `RelativeConicArcs.AMELU.FourCopyContraction`
@@ -103,6 +106,15 @@ equivalence over the explicit marginal Weyl expansion realization, and the
 equal-phase MDS--CSS specialization is unconditional.  The holonomy reductions
 treat normal and arbitrary subgroups separately, and the finiteness of the
 projective Clifford group is proved rather than assumed.
+
+For contraction singular values, the sum of squared-singular-value defects
+lies between one and two times the sum of singular-value defects. In an
+orthonormal generator eigenbasis, the pointwise phase displacement is bounded
+by the generator displacement. If the compressed generator square is a
+nonnegative scalar multiple of the identity, the phase displacement restricted
+to the encoding is bounded in operator norm by the square root of that
+scalar. The manuscript proves the scalar compression from the code hypotheses
+and derives the polar and rounding statements.
 
 ## Trust boundary
 
@@ -261,10 +273,12 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.map_pencilZ`
 - `RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset`
 - `RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor`
+- `RelativeConicArcs.AMELU.norm_phaseResidual_le_generator`
 - `RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero`
 - `RelativeConicArcs.AMELU.not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences`
 - `RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear`
 - `RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality`
+- `RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram`
 - `RelativeConicArcs.AMELU.pauliSymplecticToDual_injective`
 - `RelativeConicArcs.AMELU.pencilFrameRatio_crossDifference`
 - `RelativeConicArcs.AMELU.pencilFrameRatio_eq_iff`
@@ -290,6 +304,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors`
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z`
 - `RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial`
+- `RelativeConicArcs.AMELU.singularValue_leakage_sandwich`
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear`
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_self`
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock`
