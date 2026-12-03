@@ -155,7 +155,7 @@
     "Mathlib.Topology.Irreducible",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 376,
+  "module_count": 377,
   "roots": [
     "CapGame.Affine",
     "ProjectiveCap.Binary",
@@ -769,6 +769,12 @@
       "module": "RelativeConicArcs.AMELU.SyndromeGeometry",
       "path": "RelativeConicArcs/AMELU/SyndromeGeometry.lean",
       "sha256": "9fa729c33431bea7f6bb2529f9aa90a72062422115dbe300eeaa7c6ade797061"
+    },
+    {
+      "bytes": 6032,
+      "module": "RelativeConicArcs.AMELU.SystematicFrobeniusOrbit",
+      "path": "RelativeConicArcs/AMELU/SystematicFrobeniusOrbit.lean",
+      "sha256": "ed4617d9d6295d0df4083cc83899099689d6559ff38978254a08a3ed2c49c1a3"
     },
     {
       "bytes": 15570,
@@ -1431,10 +1437,10 @@
       "sha256": "adf6ed01fc24771fe120a5190af3f0a9ce5956f4861ae2176dfb4f134fcb11e5"
     },
     {
-      "bytes": 7147,
+      "bytes": 7192,
       "module": "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
       "path": "RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-      "sha256": "25786705dc052cd6d4d703416533f7933fc86faeeffcc6412d569120fc99d92f"
+      "sha256": "4546326b5f886959051429b86c355f740bbcee953261e949ce7ccce23609ca85"
     },
     {
       "bytes": 1416,

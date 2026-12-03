@@ -169,6 +169,7 @@ roots = [
   "RelativeConicArcs.AMELU.SubsystemConjugation",
   "RelativeConicArcs.AMELU.SubsystemWeylBasis",
   "RelativeConicArcs.AMELU.SyndromeGeometry",
+  "RelativeConicArcs.AMELU.SystematicFrobeniusOrbit",
   "RelativeConicArcs.AMELU.TransportDivisor",
   "RelativeConicArcs.AMELU.UnitaryConjugation",
   "RelativeConicArcs.AMELU.WeylBasis",

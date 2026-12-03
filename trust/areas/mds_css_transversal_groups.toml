@@ -51,6 +51,7 @@ owns = [
   "RelativeConicArcs.AMELU.SubsystemConjugation",
   "RelativeConicArcs.AMELU.SubsystemWeylBasis",
   "RelativeConicArcs.AMELU.SyndromeGeometry",
+  "RelativeConicArcs.AMELU.SystematicFrobeniusOrbit",
   "RelativeConicArcs.AMELU.TransportDivisor",
   "RelativeConicArcs.AMELU.UnitaryConjugation",
   "RelativeConicArcs.AMELU.WeylBasis",
@@ -153,6 +154,9 @@ terminals = [
   "RelativeConicArcs.AMELU.pencilGalePairing_multiplier_zero_iff",
   "RelativeConicArcs.AMELU.pencilZ_eq_iff_samePencilYOrbit",
   "RelativeConicArcs.AMELU.positiveSignedCyclePolynomial_factor",
+  "RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_diagonal_similarity",
+  "RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_transpose_diagonal_similarity",
+  "RelativeConicArcs.AMELU.principalMinor_offDiagonal_neg_transpose",
   "RelativeConicArcs.AMELU.projectivelyEquivalent_equalPhaseState_locallyCliffordEquivalent",
   "RelativeConicArcs.AMELU.q13_zFour_not_locallyUnitaryEquivalent_zTwelve",
   "RelativeConicArcs.AMELU.rankFourMultiplicity_eq_sixty_add_concurrency",
@@ -165,6 +169,9 @@ terminals = [
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock",
   "RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero",
   "RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three",
+  "RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff",
+  "RelativeConicArcs.AMELU.systematicCrossRatios_map",
+  "RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff",
   "RelativeConicArcs.AMELU.tensorWeylAction_X_equalPhaseState_eq_translated",
   "RelativeConicArcs.AMELU.tensorWeylAction_Z_translatedEqualPhaseState",
   "RelativeConicArcs.AMELU.tensorWeylAction_equalPhaseState_of_mem_cssLabelSpace",
@@ -550,6 +557,21 @@ gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_diagonal_similarity"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_transpose_diagonal_similarity"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.principalMinor_offDiagonal_neg_transpose"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.AMELU.projectivelyEquivalent_equalPhaseState_locallyCliffordEquivalent"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
@@ -606,6 +628,21 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.systematicCrossRatios_map"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 

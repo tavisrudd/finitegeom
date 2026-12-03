@@ -2,7 +2,7 @@
 
 This boundary records the formal artifact accompanying Tavis Rudd, *Diagonal Isoduality
 and Transversal Clifford Groups of MDS--CSS Codes* (DOI
-10.5281/zenodo.21766797).  Its scope is exactly that manuscript; this artifact
+10.5281/zenodo.21766797).  Its scope is exactly that manuscript. The companion
 paper on local-unitary rigidity and quantitative rounding for stabilizer
 absolutely maximally entangled states keeps its own separate boundary.
 
@@ -56,6 +56,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.SubsystemConjugation`
 - `RelativeConicArcs.AMELU.SubsystemWeylBasis`
 - `RelativeConicArcs.AMELU.SyndromeGeometry`
+- `RelativeConicArcs.AMELU.SystematicFrobeniusOrbit`
 - `RelativeConicArcs.AMELU.TransportDivisor`
 - `RelativeConicArcs.AMELU.UnitaryConjugation`
 - `RelativeConicArcs.AMELU.WeylBasis`
@@ -91,7 +92,14 @@ a Pauli-label subspace by symplectic pairing with an ambient label.  For a
 linear `[2m,m,m+1]` code over a finite field it proves that the space of
 diagonal multipliers carrying the code to its dual has dimension zero or one,
 that a nonzero multiplier has full support, and that the witness is unique up
-to a unit scalar.  It proves the coset and syndrome geometry of translated
+to a unit scalar. For a systematic block with nonzero entries, normalized
+cross-ratios classify the block up to row and column scaling and commute with a
+field automorphism. Every principal minor transforms by the same field
+automorphism under diagonal similarity or transpose-diagonal similarity.
+Exchanging and taking the negative transpose of the off-diagonal blocks
+preserves all principal minors. The identification of principal minors with
+signed complementary Plücker products and their converse classification are
+proved in the manuscript. The closure also proves the coset and syndrome geometry of translated
 equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
 disjointness and field-automorphism equivariance, the marginal-moment algebra,
@@ -118,13 +126,9 @@ the manuscript rather than inside this closure.
 
 ## Trust boundary
 
-Three six-party graph cardinalities — the triple, star, and perfect-matching
-counts — are discharged by exhaustive native evaluation and therefore expose
-declaration-local implementation axioms of the pinned toolchain; the rank-four
-multiplicity identity and the marginal-moment separator are proved from the
-star count and inherit its evaluation axiom.  Every other exported terminal is
-checked by kernel reduction and depends on no more than propositional
-extensionality, choice, and quotient soundness.  The closure contains no
+The six-party triple, star, and perfect-matching counts use kernel-checked
+proofs. Every exported terminal depends on no more than propositional
+extensionality, choice, and quotient soundness. The closure contains no
 generated certificate, imported external data, user axiom, unsafe declaration,
 or admitted proof.
 
@@ -210,6 +214,9 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.pencilGalePairing_multiplier_zero_iff`
 - `RelativeConicArcs.AMELU.pencilZ_eq_iff_samePencilYOrbit`
 - `RelativeConicArcs.AMELU.positiveSignedCyclePolynomial_factor`
+- `RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_diagonal_similarity`
+- `RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_transpose_diagonal_similarity`
+- `RelativeConicArcs.AMELU.principalMinor_offDiagonal_neg_transpose`
 - `RelativeConicArcs.AMELU.projectivelyEquivalent_equalPhaseState_locallyCliffordEquivalent`
 - `RelativeConicArcs.AMELU.q13_zFour_not_locallyUnitaryEquivalent_zTwelve`
 - `RelativeConicArcs.AMELU.rankFourMultiplicity_eq_sixty_add_concurrency`
@@ -222,6 +229,9 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock`
 - `RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero`
 - `RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three`
+- `RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff`
+- `RelativeConicArcs.AMELU.systematicCrossRatios_map`
+- `RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff`
 - `RelativeConicArcs.AMELU.tensorWeylAction_X_equalPhaseState_eq_translated`
 - `RelativeConicArcs.AMELU.tensorWeylAction_Z_translatedEqualPhaseState`
 - `RelativeConicArcs.AMELU.tensorWeylAction_equalPhaseState_of_mem_cssLabelSpace`

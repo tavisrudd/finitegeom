@@ -9,7 +9,8 @@ dictionary, the stabilizer dictionary and character realization, the diagonal
 multiplier line and nullity test, the exact fixed-party carrier dichotomies
 with their generalized Reed--Solomon and order-16464 instances, the encoder
 conversions and equal-phase rigidity imported from the companion paper, the
-coset and syndrome geometry, the admitted-pencil quotient and its
+systematic block orbits, the principal-minor identities, the coset and syndrome
+geometry, the admitted-pencil quotient and its
 classifications, the Frobenius-sector divisors, the marginal-moment separator,
 the fixed-party logical phase, the four-copy separator, the transport divisor,
 and the party-extension splitting consequences.
@@ -90,6 +91,9 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.pencilGalePairing_multiplier_zero_iff
 #print axioms RelativeConicArcs.AMELU.pencilZ_eq_iff_samePencilYOrbit
 #print axioms RelativeConicArcs.AMELU.positiveSignedCyclePolynomial_factor
+#print axioms RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_diagonal_similarity
+#print axioms RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_transpose_diagonal_similarity
+#print axioms RelativeConicArcs.AMELU.principalMinor_offDiagonal_neg_transpose
 #print axioms RelativeConicArcs.AMELU.projectivelyEquivalent_equalPhaseState_locallyCliffordEquivalent
 #print axioms RelativeConicArcs.AMELU.q13_zFour_not_locallyUnitaryEquivalent_zTwelve
 #print axioms RelativeConicArcs.AMELU.rankFourMultiplicity_eq_sixty_add_concurrency
@@ -102,6 +106,9 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock
 #print axioms RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero
 #print axioms RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three
+#print axioms RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff
+#print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map
+#print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff
 #print axioms RelativeConicArcs.AMELU.tensorWeylAction_X_equalPhaseState_eq_translated
 #print axioms RelativeConicArcs.AMELU.tensorWeylAction_Z_translatedEqualPhaseState
 #print axioms RelativeConicArcs.AMELU.tensorWeylAction_equalPhaseState_of_mem_cssLabelSpace

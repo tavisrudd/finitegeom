@@ -21,6 +21,10 @@ record each gate, its terminal declarations, and expected axiom sets;
 
 - `trust/` contains the claim boundaries, terminal ledgers, and reproducible
   axiom audit.
+- `trust/manifests/mds_css_transversal_groups.json` records the diagonal
+  isoduality boundary: the multiplier line and nullity test, the exact
+  fixed-party transversal logical group it selects, the admitted-pencil
+  quotient, the syndrome geometry, and the transport divisor.
 - `trust/manifests/complete_ports.json` content-addresses the bounded
   repair-port boundary: the coefficient-port object and intrinsic reconstruction
   radius, the standard-code duality bridge, minimum-port reconstruction for

@@ -47,7 +47,7 @@
     "Mathlib.Topology.Instances.Matrix",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 66,
+  "module_count": 67,
   "roots": [
     "RelativeConicArcs.Gates.MDSCSSTransversalGeometry"
   ],
@@ -330,6 +330,12 @@
       "sha256": "9fa729c33431bea7f6bb2529f9aa90a72062422115dbe300eeaa7c6ade797061"
     },
     {
+      "bytes": 6032,
+      "module": "RelativeConicArcs.AMELU.SystematicFrobeniusOrbit",
+      "path": "RelativeConicArcs/AMELU/SystematicFrobeniusOrbit.lean",
+      "sha256": "ed4617d9d6295d0df4083cc83899099689d6559ff38978254a08a3ed2c49c1a3"
+    },
+    {
       "bytes": 15570,
       "module": "RelativeConicArcs.AMELU.TransportDivisor",
       "path": "RelativeConicArcs/AMELU/TransportDivisor.lean",
@@ -420,10 +426,10 @@
       "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
     },
     {
-      "bytes": 7147,
+      "bytes": 7192,
       "module": "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
       "path": "RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-      "sha256": "25786705dc052cd6d4d703416533f7933fc86faeeffcc6412d569120fc99d92f"
+      "sha256": "4546326b5f886959051429b86c355f740bbcee953261e949ce7ccce23609ca85"
     },
     {
       "bytes": 24547,
