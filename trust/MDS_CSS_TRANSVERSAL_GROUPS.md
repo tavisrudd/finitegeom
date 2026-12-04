@@ -18,14 +18,18 @@ and consists of:
 - `RelativeConicArcs.AMELU.BalancedColumnShuffle`
 - `RelativeConicArcs.AMELU.BalancedExchangeCardinality`
 - `RelativeConicArcs.AMELU.CSS`
+- `RelativeConicArcs.AMELU.CodeFourierCharacterSum`
 - `RelativeConicArcs.AMELU.Definitions`
 - `RelativeConicArcs.AMELU.DiagonalIsoduality`
 - `RelativeConicArcs.AMELU.DiagonalTensor`
 - `RelativeConicArcs.AMELU.DiagonalTensorEquiv`
 - `RelativeConicArcs.AMELU.Dictionary`
 - `RelativeConicArcs.AMELU.EncoderTransversal`
+- `RelativeConicArcs.AMELU.EqualPhaseFourierDuality`
+- `RelativeConicArcs.AMELU.EqualPhasePermutationAction`
 - `RelativeConicArcs.AMELU.ExtensionFieldPencil`
 - `RelativeConicArcs.AMELU.FieldTwistDualCode`
+- `RelativeConicArcs.AMELU.FiniteFieldFourierMatrix`
 - `RelativeConicArcs.AMELU.FourCopyContraction`
 - `RelativeConicArcs.AMELU.FourMarginalDiagonal`
 - `RelativeConicArcs.AMELU.FourMarginalIntertwining`
@@ -47,6 +51,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.MarginalWeylExpansion`
 - `RelativeConicArcs.AMELU.MarkedAssociationClassification`
 - `RelativeConicArcs.AMELU.MarkedAssociationFrobeniusOrbit`
+- `RelativeConicArcs.AMELU.MarkedCodeStateLocalEquivalence`
 - `RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence`
 - `RelativeConicArcs.AMELU.NonabelianExtensionInvariant`
 - `RelativeConicArcs.AMELU.OffDiagonalCutRank`
@@ -160,9 +165,16 @@ the MDS parameters and commute with Euclidean duality. In a finite field of char
 `x ↦ x^(p^j)` for `0 ≤ j < e`. The finite-field criterion tests equality
 of normalized coordinates after one of these powers, with a single
 exponent for the entire vector. Over the prime field the only power in
-this range is the identity. Passing from classical code
-equivalence to quantum-state
-equivalence uses the manuscript's separate argument. The closure also proves the coset and syndrome geometry of
+this range is the identity. The finite-field Fourier matrix is unitary, and
+the corresponding product Fourier operator sends a half-rate equal-phase
+code state exactly to the equal-phase state of the Euclidean dual. A
+coordinatewise field twist and invertible rescaling act through
+single-site permutation unitaries. These give an exact fixed-party product
+unitary for each marked twist equivalence with optional duality. The
+closure also constructs such a product unitary from a common Galois orbit
+of the signed coordinates given no-cut principal-minor reconstruction.
+The implication from local-unitary equivalence to the association orbit
+uses the manuscript's rigidity argument. The closure also proves the coset and syndrome geometry of
 translated equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
 disjointness and field-automorphism equivariance, the marginal-moment algebra,
@@ -250,11 +262,15 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.exists_row_column_scaling_of_markedDiagonallyEquivalent`
 - `RelativeConicArcs.AMELU.fieldTwistCode_dualCode`
 - `RelativeConicArcs.AMELU.fieldTwistCode_systematicRowCode`
+- `RelativeConicArcs.AMELU.finiteFieldFourierMatrix_isUnitary`
 - `RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus`
 - `RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus`
+- `RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_markedTwistEquivalentOrDual`
+- `RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_systematicAssociation_galoisOrbit`
 - `RelativeConicArcs.AMELU.genericCSSLabel_lowerDualityShear`
 - `RelativeConicArcs.AMELU.genericCSSLabel_upperDualityShear`
 - `RelativeConicArcs.AMELU.genericDiagonalDualityOfMultiplier`
+- `RelativeConicArcs.AMELU.genericLocalAction_fourier_equalPhaseState_dual`
 - `RelativeConicArcs.AMELU.genericLocallyUnitaryEquivalent_equalPhaseState_implies_genericLocallyCliffordEquivalent`
 - `RelativeConicArcs.AMELU.genericPartyPermutationExtension_splits_iff`
 - `RelativeConicArcs.AMELU.genericPartyPermutationFactorSet_associativity`

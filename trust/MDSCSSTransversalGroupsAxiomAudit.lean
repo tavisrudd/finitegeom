@@ -11,7 +11,8 @@ with their generalized Reed--Solomon and order-16464 instances, the encoder
 conversions and equal-phase rigidity imported from the companion paper, the
 systematic block orbits, the signed association coordinates, principal-minor
 identities, crossing-rank formulas, and both directions of the
-fixed-field marked-equivalence criterion and its Frobenius transport, the coset and syndrome
+fixed-field marked-equivalence criterion, its Frobenius transport, and the
+constructive fixed-party product unitaries, the coset and syndrome
 geometry, the admitted-pencil quotient and its
 classifications, the Frobenius-sector divisors, the marginal-moment separator,
 the fixed-party logical phase, the four-copy separator, the transport divisor,
@@ -64,11 +65,15 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.exists_row_column_scaling_of_markedDiagonallyEquivalent
 #print axioms RelativeConicArcs.AMELU.fieldTwistCode_dualCode
 #print axioms RelativeConicArcs.AMELU.fieldTwistCode_systematicRowCode
+#print axioms RelativeConicArcs.AMELU.finiteFieldFourierMatrix_isUnitary
 #print axioms RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus
 #print axioms RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus
+#print axioms RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_markedTwistEquivalentOrDual
+#print axioms RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_systematicAssociation_galoisOrbit
 #print axioms RelativeConicArcs.AMELU.genericCSSLabel_lowerDualityShear
 #print axioms RelativeConicArcs.AMELU.genericCSSLabel_upperDualityShear
 #print axioms RelativeConicArcs.AMELU.genericDiagonalDualityOfMultiplier
+#print axioms RelativeConicArcs.AMELU.genericLocalAction_fourier_equalPhaseState_dual
 #print axioms RelativeConicArcs.AMELU.genericLocallyUnitaryEquivalent_equalPhaseState_implies_genericLocallyCliffordEquivalent
 #print axioms RelativeConicArcs.AMELU.genericPartyPermutationExtension_splits_iff
 #print axioms RelativeConicArcs.AMELU.genericPartyPermutationFactorSet_associativity

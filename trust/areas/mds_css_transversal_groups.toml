@@ -13,14 +13,18 @@ owns = [
   "RelativeConicArcs.AMELU.BalancedColumnShuffle",
   "RelativeConicArcs.AMELU.BalancedExchangeCardinality",
   "RelativeConicArcs.AMELU.CSS",
+  "RelativeConicArcs.AMELU.CodeFourierCharacterSum",
   "RelativeConicArcs.AMELU.Definitions",
   "RelativeConicArcs.AMELU.DiagonalIsoduality",
   "RelativeConicArcs.AMELU.DiagonalTensor",
   "RelativeConicArcs.AMELU.DiagonalTensorEquiv",
   "RelativeConicArcs.AMELU.Dictionary",
   "RelativeConicArcs.AMELU.EncoderTransversal",
+  "RelativeConicArcs.AMELU.EqualPhaseFourierDuality",
+  "RelativeConicArcs.AMELU.EqualPhasePermutationAction",
   "RelativeConicArcs.AMELU.ExtensionFieldPencil",
   "RelativeConicArcs.AMELU.FieldTwistDualCode",
+  "RelativeConicArcs.AMELU.FiniteFieldFourierMatrix",
   "RelativeConicArcs.AMELU.FourCopyContraction",
   "RelativeConicArcs.AMELU.FourMarginalDiagonal",
   "RelativeConicArcs.AMELU.FourMarginalIntertwining",
@@ -42,6 +46,7 @@ owns = [
   "RelativeConicArcs.AMELU.MarginalWeylExpansion",
   "RelativeConicArcs.AMELU.MarkedAssociationClassification",
   "RelativeConicArcs.AMELU.MarkedAssociationFrobeniusOrbit",
+  "RelativeConicArcs.AMELU.MarkedCodeStateLocalEquivalence",
   "RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence",
   "RelativeConicArcs.AMELU.NonabelianExtensionInvariant",
   "RelativeConicArcs.AMELU.OffDiagonalCutRank",
@@ -150,11 +155,15 @@ terminals = [
   "RelativeConicArcs.AMELU.exists_row_column_scaling_of_markedDiagonallyEquivalent",
   "RelativeConicArcs.AMELU.fieldTwistCode_dualCode",
   "RelativeConicArcs.AMELU.fieldTwistCode_systematicRowCode",
+  "RelativeConicArcs.AMELU.finiteFieldFourierMatrix_isUnitary",
   "RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus",
   "RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus",
+  "RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_markedTwistEquivalentOrDual",
+  "RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_systematicAssociation_galoisOrbit",
   "RelativeConicArcs.AMELU.genericCSSLabel_lowerDualityShear",
   "RelativeConicArcs.AMELU.genericCSSLabel_upperDualityShear",
   "RelativeConicArcs.AMELU.genericDiagonalDualityOfMultiplier",
+  "RelativeConicArcs.AMELU.genericLocalAction_fourier_equalPhaseState_dual",
   "RelativeConicArcs.AMELU.genericLocallyUnitaryEquivalent_equalPhaseState_implies_genericLocallyCliffordEquivalent",
   "RelativeConicArcs.AMELU.genericPartyPermutationExtension_splits_iff",
   "RelativeConicArcs.AMELU.genericPartyPermutationFactorSet_associativity",
@@ -493,12 +502,27 @@ gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.AMELU.finiteFieldFourierMatrix_isUnitary"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_markedTwistEquivalentOrDual"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_systematicAssociation_galoisOrbit"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
@@ -514,6 +538,11 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.genericDiagonalDualityOfMultiplier"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.genericLocalAction_fourier_equalPhaseState_dual"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 

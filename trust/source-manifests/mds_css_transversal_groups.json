@@ -48,13 +48,14 @@
     "Mathlib.LinearAlgebra.Projectivization.Subspace",
     "Mathlib.LinearAlgebra.Span.Basic",
     "Mathlib.Logic.Equiv.Set",
+    "Mathlib.NumberTheory.LegendreSymbol.Complex",
     "Mathlib.Order.Lattice.Nat",
     "Mathlib.Tactic",
     "Mathlib.Topology.Algebra.Group.Quotient",
     "Mathlib.Topology.Instances.Matrix",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 92,
+  "module_count": 97,
   "roots": [
     "RelativeConicArcs.Gates.MDSCSSTransversalGeometry"
   ],
@@ -109,6 +110,12 @@
       "sha256": "1ef42d91d72f7940b7c985c0cf736bb0af93541f99101115269fe7c410cddb66"
     },
     {
+      "bytes": 3475,
+      "module": "RelativeConicArcs.AMELU.CodeFourierCharacterSum",
+      "path": "RelativeConicArcs/AMELU/CodeFourierCharacterSum.lean",
+      "sha256": "f905f29ccf789d8af979e102e85bf316b834c3d907d8a472c8f3b676cddebd02"
+    },
+    {
       "bytes": 15935,
       "module": "RelativeConicArcs.AMELU.Definitions",
       "path": "RelativeConicArcs/AMELU/Definitions.lean",
@@ -145,6 +152,18 @@
       "sha256": "649fce7d6dd7d6a724fcea2d0485bfcb1d1f19bf37cd31d5cd7b0671d29ece89"
     },
     {
+      "bytes": 3813,
+      "module": "RelativeConicArcs.AMELU.EqualPhaseFourierDuality",
+      "path": "RelativeConicArcs/AMELU/EqualPhaseFourierDuality.lean",
+      "sha256": "cb7a83e8d6bbb4a1344f66ae16129706bc30b8fbbbab3a52b0e8970a07f33a1c"
+    },
+    {
+      "bytes": 4554,
+      "module": "RelativeConicArcs.AMELU.EqualPhasePermutationAction",
+      "path": "RelativeConicArcs/AMELU/EqualPhasePermutationAction.lean",
+      "sha256": "275336d66ab7e0e1a74f928a39cdcbeaa3666fc883847b1a54e9c06f6d3b90af"
+    },
+    {
       "bytes": 11572,
       "module": "RelativeConicArcs.AMELU.ExtensionFieldPencil",
       "path": "RelativeConicArcs/AMELU/ExtensionFieldPencil.lean",
@@ -155,6 +174,12 @@
       "module": "RelativeConicArcs.AMELU.FieldTwistDualCode",
       "path": "RelativeConicArcs/AMELU/FieldTwistDualCode.lean",
       "sha256": "aab83a5d32f1795756b9f41a317c6c3702354e4c572fc911634ab816ae3f63c1"
+    },
+    {
+      "bytes": 3567,
+      "module": "RelativeConicArcs.AMELU.FiniteFieldFourierMatrix",
+      "path": "RelativeConicArcs/AMELU/FiniteFieldFourierMatrix.lean",
+      "sha256": "c4cfa506c5e05af1af8af9d192455c105ccd85e9e126b7857764cc02e79ac81f"
     },
     {
       "bytes": 12000,
@@ -281,6 +306,12 @@
       "module": "RelativeConicArcs.AMELU.MarkedAssociationFrobeniusOrbit",
       "path": "RelativeConicArcs/AMELU/MarkedAssociationFrobeniusOrbit.lean",
       "sha256": "d1bdb3f6ed3531a1586fd4462f114875b108c98960297a07f5414832f15f526f"
+    },
+    {
+      "bytes": 4687,
+      "module": "RelativeConicArcs.AMELU.MarkedCodeStateLocalEquivalence",
+      "path": "RelativeConicArcs/AMELU/MarkedCodeStateLocalEquivalence.lean",
+      "sha256": "eb69871f1c92f63034192438fcfaa162e7f4cf1564a7bcb209fd239359b25582"
     },
     {
       "bytes": 4999,
@@ -583,10 +614,10 @@
       "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
     },
     {
-      "bytes": 10030,
+      "bytes": 10592,
       "module": "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
       "path": "RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-      "sha256": "9be7407f17691bd8f095332fdfa37718910c2a222c07005ee575bde726a80c3f"
+      "sha256": "66c3de951c78c461fb2cf8f73e06207b428e4da79811ac231d40b81d3968db70"
     },
     {
       "bytes": 24547,
