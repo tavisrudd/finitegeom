@@ -8,7 +8,10 @@ owns = [
   "FiniteGeom.Code",
   "ProjectiveCap.PlaneTransitivity",
   "ProjectiveCap.Projective",
+  "RelativeConicArcs.AMELU.AssociationPrincipalMinor",
   "RelativeConicArcs.AMELU.AutomorphismExactSequence",
+  "RelativeConicArcs.AMELU.BalancedColumnShuffle",
+  "RelativeConicArcs.AMELU.BalancedExchangeCardinality",
   "RelativeConicArcs.AMELU.CSS",
   "RelativeConicArcs.AMELU.Definitions",
   "RelativeConicArcs.AMELU.DiagonalIsoduality",
@@ -37,15 +40,19 @@ owns = [
   "RelativeConicArcs.AMELU.MarginalMoment",
   "RelativeConicArcs.AMELU.MarginalWeylExpansion",
   "RelativeConicArcs.AMELU.NonabelianExtensionInvariant",
+  "RelativeConicArcs.AMELU.OffDiagonalUnbalancedMinor",
   "RelativeConicArcs.AMELU.OrderedFourConjugation",
   "RelativeConicArcs.AMELU.PartialTraceCovariance",
   "RelativeConicArcs.AMELU.PartyExtensionSplitting",
   "RelativeConicArcs.AMELU.PartyPermutation",
   "RelativeConicArcs.AMELU.PencilClassification",
+  "RelativeConicArcs.AMELU.PrincipalMinorColumnSelection",
   "RelativeConicArcs.AMELU.ProductUnitaryAutomorphismGroup",
   "RelativeConicArcs.AMELU.ProductUnitarySymmetry",
   "RelativeConicArcs.AMELU.ProductUnitarySymmetryTopology",
+  "RelativeConicArcs.AMELU.ProjectiveAssociationCoordinates",
   "RelativeConicArcs.AMELU.ProjectiveClifford",
+  "RelativeConicArcs.AMELU.SignedComplementaryMinors",
   "RelativeConicArcs.AMELU.StabilizerDictionary",
   "RelativeConicArcs.AMELU.StateMarginalCovariance",
   "RelativeConicArcs.AMELU.SubsystemConjugation",
@@ -93,6 +100,7 @@ terminals = [
   "RelativeConicArcs.AMELU.admitted_nonGRS_map_iff",
   "RelativeConicArcs.AMELU.admitted_nonGRS_pencil_classified_by_z",
   "RelativeConicArcs.AMELU.affineSpecialLinearOrder_seven",
+  "RelativeConicArcs.AMELU.associationExchangeIndices_balanced",
   "RelativeConicArcs.AMELU.axialCyclePolynomial_factor",
   "RelativeConicArcs.AMELU.card_marginalStars",
   "RelativeConicArcs.AMELU.card_marginalTriples",
@@ -100,6 +108,8 @@ terminals = [
   "RelativeConicArcs.AMELU.contractionMatchingRank_normalizeContractionPattern",
   "RelativeConicArcs.AMELU.contractionRankOrbitSum_permuteContractionPattern",
   "RelativeConicArcs.AMELU.cssLabelSpace_isPauliLagrangian",
+  "RelativeConicArcs.AMELU.det_principalColumnSelection",
+  "RelativeConicArcs.AMELU.det_splitColumnMatrix",
   "RelativeConicArcs.AMELU.diagonalDualityMultiplierSpace_finrank_eq_zero_or_one",
   "RelativeConicArcs.AMELU.diagonalDualityNullity_fixedPartyProjectiveTransversal_dichotomy",
   "RelativeConicArcs.AMELU.diagonalDuality_existsUnique_unit_smul_eq",
@@ -114,6 +124,8 @@ terminals = [
   "RelativeConicArcs.AMELU.equalPhaseState_hasMinimalComputationalSupport",
   "RelativeConicArcs.AMELU.existsUnique_arcSyndrome_supported_on_three",
   "RelativeConicArcs.AMELU.existsUnique_arcSyndrome_weight_three_on_support",
+  "RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_iff_balanced",
+  "RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced",
   "RelativeConicArcs.AMELU.exists_pauliLabel_pairing_eq_dual",
   "RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus",
   "RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus",
@@ -143,9 +155,13 @@ terminals = [
   "RelativeConicArcs.AMELU.map_pencilZ",
   "RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset",
   "RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor",
+  "RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor",
+  "RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_galeDual",
+  "RelativeConicArcs.AMELU.normalizedSystematicAssociation_eq_iff_principalMinors_eq",
   "RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero",
   "RelativeConicArcs.AMELU.not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences",
   "RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear",
+  "RelativeConicArcs.AMELU.offDiagonal_fromBlocks_principalMinor_eq_zero_of_unbalanced",
   "RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality",
   "RelativeConicArcs.AMELU.pauliSymplecticToDual_injective",
   "RelativeConicArcs.AMELU.pencilFrameRatio_crossDifference",
@@ -163,12 +179,16 @@ terminals = [
   "RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_axial_of_charSeven",
   "RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors",
   "RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z",
+  "RelativeConicArcs.AMELU.signedComplementaryMinorProduct_eq_of_sameColumns",
   "RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial",
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear",
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_self",
   "RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock",
   "RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero",
   "RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three",
+  "RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor",
+  "RelativeConicArcs.AMELU.systematicAssociationCoordinate_one",
+  "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq",
   "RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff",
   "RelativeConicArcs.AMELU.systematicCrossRatios_map",
   "RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff",
@@ -252,6 +272,11 @@ gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.AMELU.associationExchangeIndices_balanced"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.AMELU.axialCyclePolynomial_factor"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Quot.sound", "propext"]
@@ -283,6 +308,16 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.cssLabelSpace_isPauliLagrangian"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.det_principalColumnSelection"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.det_splitColumnMatrix"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
@@ -353,6 +388,16 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.existsUnique_arcSyndrome_weight_three_on_support"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_iff_balanced"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
@@ -502,6 +547,21 @@ gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_galeDual"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.normalizedSystematicAssociation_eq_iff_principalMinors_eq"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
@@ -513,6 +573,11 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.offDiagonal_fromBlocks_principalMinor_eq_zero_of_unbalanced"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
@@ -602,6 +667,11 @@ gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.AMELU.signedComplementaryMinorProduct_eq_of_sameColumns"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Quot.sound", "propext"]
@@ -628,6 +698,21 @@ expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
 declaration = "RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.systematicAssociationCoordinate_one"
+gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq"
 gates = ["RelativeConicArcs.Gates.MDSCSSTransversalGeometry"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 

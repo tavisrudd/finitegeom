@@ -50,6 +50,7 @@
     "Mathlib.Data.Finset.Basic",
     "Mathlib.Data.Finset.Card",
     "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Finset.Sum",
     "Mathlib.Data.Fintype.Basic",
     "Mathlib.Data.Fintype.BigOperators",
     "Mathlib.Data.Fintype.Card",
@@ -57,6 +58,7 @@
     "Mathlib.Data.Fintype.EquivFin",
     "Mathlib.Data.Fintype.Pi",
     "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Fintype.Sum",
     "Mathlib.Data.List.Fold",
     "Mathlib.Data.Matrix.Basic",
     "Mathlib.Data.Matrix.Basis",
@@ -131,6 +133,7 @@
     "Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv",
     "Mathlib.LinearAlgebra.Span.Basic",
     "Mathlib.LinearAlgebra.Vandermonde",
+    "Mathlib.Logic.Equiv.Set",
     "Mathlib.MeasureTheory.Constructions.HaarToSphere",
     "Mathlib.MeasureTheory.Integral.Gamma",
     "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
@@ -157,7 +160,7 @@
     "Mathlib.Topology.Irreducible",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 378,
+  "module_count": 385,
   "roots": [
     "CapGame.Affine",
     "ProjectiveCap.Binary",
@@ -497,10 +500,28 @@
       "sha256": "be61eda7439d0caf7de6e897c9c71977659cea4378159359f705865bf1c473a3"
     },
     {
+      "bytes": 8172,
+      "module": "RelativeConicArcs.AMELU.AssociationPrincipalMinor",
+      "path": "RelativeConicArcs/AMELU/AssociationPrincipalMinor.lean",
+      "sha256": "3da88cfa8f5487256f5d24f493d05113a24912a30eacf510b51b91d3c16801e6"
+    },
+    {
       "bytes": 52538,
       "module": "RelativeConicArcs.AMELU.AutomorphismExactSequence",
       "path": "RelativeConicArcs/AMELU/AutomorphismExactSequence.lean",
       "sha256": "dd4bbb01567ca14e861a1fd0afed2233a91d79e9981f486233c8f971c948d0a8"
+    },
+    {
+      "bytes": 2813,
+      "module": "RelativeConicArcs.AMELU.BalancedColumnShuffle",
+      "path": "RelativeConicArcs/AMELU/BalancedColumnShuffle.lean",
+      "sha256": "5f4cebeae2cd8c9ff620c980f293a92ca663a5b48bb2450cee0e80341dc826a2"
+    },
+    {
+      "bytes": 2462,
+      "module": "RelativeConicArcs.AMELU.BalancedExchangeCardinality",
+      "path": "RelativeConicArcs/AMELU/BalancedExchangeCardinality.lean",
+      "sha256": "d8297ed369d59b4299b6edcb2918162f87b9cfc5b93629ec1d52bd26ca257efc"
     },
     {
       "bytes": 3591,
@@ -683,6 +704,12 @@
       "sha256": "9877d69b592b0d1ee0abe14870863984d5313989eb804695a788d29146fec4ee"
     },
     {
+      "bytes": 4440,
+      "module": "RelativeConicArcs.AMELU.OffDiagonalUnbalancedMinor",
+      "path": "RelativeConicArcs/AMELU/OffDiagonalUnbalancedMinor.lean",
+      "sha256": "838ec91baf8803845c77a7d8ca4de303c2015bb30ca4e99286ba3e8060137fe0"
+    },
+    {
       "bytes": 7479,
       "module": "RelativeConicArcs.AMELU.OrderedFourConjugation",
       "path": "RelativeConicArcs/AMELU/OrderedFourConjugation.lean",
@@ -713,6 +740,12 @@
       "sha256": "5644d034eaa11f3092bf314abea1626dc0f7d20300d900a0fa028b74aeb45ae2"
     },
     {
+      "bytes": 2365,
+      "module": "RelativeConicArcs.AMELU.PrincipalMinorColumnSelection",
+      "path": "RelativeConicArcs/AMELU/PrincipalMinorColumnSelection.lean",
+      "sha256": "a222b4cde753a8e71b2a76a20b9edfa9e829694559b94775a5d9d597604eedfd"
+    },
+    {
       "bytes": 35945,
       "module": "RelativeConicArcs.AMELU.ProductUnitaryAutomorphismGroup",
       "path": "RelativeConicArcs/AMELU/ProductUnitaryAutomorphismGroup.lean",
@@ -731,10 +764,22 @@
       "sha256": "a4fcb8897d09d6697bbd219fa96652af98f138ed641ee3c271e31263a9280c3d"
     },
     {
+      "bytes": 2908,
+      "module": "RelativeConicArcs.AMELU.ProjectiveAssociationCoordinates",
+      "path": "RelativeConicArcs/AMELU/ProjectiveAssociationCoordinates.lean",
+      "sha256": "8182ebb3ebedce6c58cbed436094b8519d47d509e74ac456ec394ebff88636b6"
+    },
+    {
       "bytes": 14724,
       "module": "RelativeConicArcs.AMELU.ProjectiveClifford",
       "path": "RelativeConicArcs/AMELU/ProjectiveClifford.lean",
       "sha256": "2f44c1923f0c63230b4fd12ea47379636d1c734718a24536447f2288a343ed71"
+    },
+    {
+      "bytes": 2713,
+      "module": "RelativeConicArcs.AMELU.SignedComplementaryMinors",
+      "path": "RelativeConicArcs/AMELU/SignedComplementaryMinors.lean",
+      "sha256": "adad7208e191a132a566652e736fb8b0aa4ae31a8c69b4522742a3a43a69d8dd"
     },
     {
       "bytes": 33023,
@@ -1445,10 +1490,10 @@
       "sha256": "adf6ed01fc24771fe120a5190af3f0a9ce5956f4861ae2176dfb4f134fcb11e5"
     },
     {
-      "bytes": 7192,
+      "bytes": 7935,
       "module": "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
       "path": "RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-      "sha256": "4546326b5f886959051429b86c355f740bbcee953261e949ce7ccce23609ca85"
+      "sha256": "92b6c294fcef46292bbceb2f08ab66b5fbd6ed467e893adde4c2b7d1f0bcf845"
     },
     {
       "bytes": 1416,

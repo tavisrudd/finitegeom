@@ -9,7 +9,8 @@ dictionary, the stabilizer dictionary and character realization, the diagonal
 multiplier line and nullity test, the exact fixed-party carrier dichotomies
 with their generalized Reed--Solomon and order-16464 instances, the encoder
 conversions and equal-phase rigidity imported from the companion paper, the
-systematic block orbits, the principal-minor identities, the coset and syndrome
+systematic block orbits, the signed association coordinates and principal-minor
+identities, the coset and syndrome
 geometry, the admitted-pencil quotient and its
 classifications, the Frobenius-sector divisors, the marginal-moment separator,
 the fixed-party logical phase, the four-copy separator, the transport divisor,
@@ -30,6 +31,7 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.admitted_nonGRS_map_iff
 #print axioms RelativeConicArcs.AMELU.admitted_nonGRS_pencil_classified_by_z
 #print axioms RelativeConicArcs.AMELU.affineSpecialLinearOrder_seven
+#print axioms RelativeConicArcs.AMELU.associationExchangeIndices_balanced
 #print axioms RelativeConicArcs.AMELU.axialCyclePolynomial_factor
 #print axioms RelativeConicArcs.AMELU.card_marginalStars
 #print axioms RelativeConicArcs.AMELU.card_marginalTriples
@@ -37,6 +39,8 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.contractionMatchingRank_normalizeContractionPattern
 #print axioms RelativeConicArcs.AMELU.contractionRankOrbitSum_permuteContractionPattern
 #print axioms RelativeConicArcs.AMELU.cssLabelSpace_isPauliLagrangian
+#print axioms RelativeConicArcs.AMELU.det_principalColumnSelection
+#print axioms RelativeConicArcs.AMELU.det_splitColumnMatrix
 #print axioms RelativeConicArcs.AMELU.diagonalDualityMultiplierSpace_finrank_eq_zero_or_one
 #print axioms RelativeConicArcs.AMELU.diagonalDualityNullity_fixedPartyProjectiveTransversal_dichotomy
 #print axioms RelativeConicArcs.AMELU.diagonalDuality_existsUnique_unit_smul_eq
@@ -51,6 +55,8 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.equalPhaseState_hasMinimalComputationalSupport
 #print axioms RelativeConicArcs.AMELU.existsUnique_arcSyndrome_supported_on_three
 #print axioms RelativeConicArcs.AMELU.existsUnique_arcSyndrome_weight_three_on_support
+#print axioms RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_iff_balanced
+#print axioms RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced
 #print axioms RelativeConicArcs.AMELU.exists_pauliLabel_pairing_eq_dual
 #print axioms RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus
 #print axioms RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus
@@ -80,9 +86,13 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.map_pencilZ
 #print axioms RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset
 #print axioms RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor
+#print axioms RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor
+#print axioms RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_galeDual
+#print axioms RelativeConicArcs.AMELU.normalizedSystematicAssociation_eq_iff_principalMinors_eq
 #print axioms RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero
 #print axioms RelativeConicArcs.AMELU.not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences
 #print axioms RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear
+#print axioms RelativeConicArcs.AMELU.offDiagonal_fromBlocks_principalMinor_eq_zero_of_unbalanced
 #print axioms RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality
 #print axioms RelativeConicArcs.AMELU.pauliSymplecticToDual_injective
 #print axioms RelativeConicArcs.AMELU.pencilFrameRatio_crossDifference
@@ -100,12 +110,16 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_axial_of_charSeven
 #print axioms RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors
 #print axioms RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z
+#print axioms RelativeConicArcs.AMELU.signedComplementaryMinorProduct_eq_of_sameColumns
 #print axioms RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_self
 #print axioms RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock
 #print axioms RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero
 #print axioms RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three
+#print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor
+#print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_one
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff

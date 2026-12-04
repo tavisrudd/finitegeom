@@ -13,7 +13,10 @@ and consists of:
 - `FiniteGeom.Code`
 - `ProjectiveCap.PlaneTransitivity`
 - `ProjectiveCap.Projective`
+- `RelativeConicArcs.AMELU.AssociationPrincipalMinor`
 - `RelativeConicArcs.AMELU.AutomorphismExactSequence`
+- `RelativeConicArcs.AMELU.BalancedColumnShuffle`
+- `RelativeConicArcs.AMELU.BalancedExchangeCardinality`
 - `RelativeConicArcs.AMELU.CSS`
 - `RelativeConicArcs.AMELU.Definitions`
 - `RelativeConicArcs.AMELU.DiagonalIsoduality`
@@ -42,15 +45,19 @@ and consists of:
 - `RelativeConicArcs.AMELU.MarginalMoment`
 - `RelativeConicArcs.AMELU.MarginalWeylExpansion`
 - `RelativeConicArcs.AMELU.NonabelianExtensionInvariant`
+- `RelativeConicArcs.AMELU.OffDiagonalUnbalancedMinor`
 - `RelativeConicArcs.AMELU.OrderedFourConjugation`
 - `RelativeConicArcs.AMELU.PartialTraceCovariance`
 - `RelativeConicArcs.AMELU.PartyExtensionSplitting`
 - `RelativeConicArcs.AMELU.PartyPermutation`
 - `RelativeConicArcs.AMELU.PencilClassification`
+- `RelativeConicArcs.AMELU.PrincipalMinorColumnSelection`
 - `RelativeConicArcs.AMELU.ProductUnitaryAutomorphismGroup`
 - `RelativeConicArcs.AMELU.ProductUnitarySymmetry`
 - `RelativeConicArcs.AMELU.ProductUnitarySymmetryTopology`
+- `RelativeConicArcs.AMELU.ProjectiveAssociationCoordinates`
 - `RelativeConicArcs.AMELU.ProjectiveClifford`
+- `RelativeConicArcs.AMELU.SignedComplementaryMinors`
 - `RelativeConicArcs.AMELU.StabilizerDictionary`
 - `RelativeConicArcs.AMELU.StateMarginalCovariance`
 - `RelativeConicArcs.AMELU.SubsystemConjugation`
@@ -97,9 +104,15 @@ cross-ratios classify the block up to row and column scaling and commute with a
 field automorphism. Every principal minor transforms by the same field
 automorphism under diagonal similarity or transpose-diagonal similarity.
 Exchanging and taking the negative transpose of the off-diagonal blocks
-preserves all principal minors. The identification of principal minors with
-signed complementary Plücker products and their converse classification are
-proved in the manuscript. The closure also proves the coset and syndrome geometry of translated
+preserves all principal minors. For an invertible systematic block over a
+field, the normalized signed complementary Plücker products are principal
+minors of the matrix with off-diagonal blocks given by the systematic block
+and its inverse. The signed products depend only on the chosen column subset.
+Proportionality of the products by one common nonzero scalar is equivalent to
+equality of all principal minors, including the vanishing minors with unequal
+block sizes. The normalized products are invariant under passage to the
+systematic Gale dual. The manuscript uses this bridge and Loewy's theorem to
+classify the marked states. The closure also proves the coset and syndrome geometry of translated
 equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
 disjointness and field-automorphism equivariance, the marginal-moment algebra,
@@ -153,6 +166,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.admitted_nonGRS_map_iff`
 - `RelativeConicArcs.AMELU.admitted_nonGRS_pencil_classified_by_z`
 - `RelativeConicArcs.AMELU.affineSpecialLinearOrder_seven`
+- `RelativeConicArcs.AMELU.associationExchangeIndices_balanced`
 - `RelativeConicArcs.AMELU.axialCyclePolynomial_factor`
 - `RelativeConicArcs.AMELU.card_marginalStars`
 - `RelativeConicArcs.AMELU.card_marginalTriples`
@@ -160,6 +174,8 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.contractionMatchingRank_normalizeContractionPattern`
 - `RelativeConicArcs.AMELU.contractionRankOrbitSum_permuteContractionPattern`
 - `RelativeConicArcs.AMELU.cssLabelSpace_isPauliLagrangian`
+- `RelativeConicArcs.AMELU.det_principalColumnSelection`
+- `RelativeConicArcs.AMELU.det_splitColumnMatrix`
 - `RelativeConicArcs.AMELU.diagonalDualityMultiplierSpace_finrank_eq_zero_or_one`
 - `RelativeConicArcs.AMELU.diagonalDualityNullity_fixedPartyProjectiveTransversal_dichotomy`
 - `RelativeConicArcs.AMELU.diagonalDuality_existsUnique_unit_smul_eq`
@@ -174,6 +190,8 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.equalPhaseState_hasMinimalComputationalSupport`
 - `RelativeConicArcs.AMELU.existsUnique_arcSyndrome_supported_on_three`
 - `RelativeConicArcs.AMELU.existsUnique_arcSyndrome_weight_three_on_support`
+- `RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_iff_balanced`
+- `RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced`
 - `RelativeConicArcs.AMELU.exists_pauliLabel_pairing_eq_dual`
 - `RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus`
 - `RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus`
@@ -203,9 +221,13 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.map_pencilZ`
 - `RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset`
 - `RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor`
+- `RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor`
+- `RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_galeDual`
+- `RelativeConicArcs.AMELU.normalizedSystematicAssociation_eq_iff_principalMinors_eq`
 - `RelativeConicArcs.AMELU.not_isDiagonallyIsodual_iff_finrank_eq_zero`
 - `RelativeConicArcs.AMELU.not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences`
 - `RelativeConicArcs.AMELU.offDiagonalBlock_fixedPartyProjectiveTransversal_eq_affineSpecialLinear`
+- `RelativeConicArcs.AMELU.offDiagonal_fromBlocks_principalMinor_eq_zero_of_unbalanced`
 - `RelativeConicArcs.AMELU.oneLegQuantumMDSParameters_singletonEquality`
 - `RelativeConicArcs.AMELU.pauliSymplecticToDual_injective`
 - `RelativeConicArcs.AMELU.pencilFrameRatio_crossDifference`
@@ -223,12 +245,16 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_axial_of_charSeven`
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors`
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z`
+- `RelativeConicArcs.AMELU.signedComplementaryMinorProduct_eq_of_sameColumns`
 - `RelativeConicArcs.AMELU.signedTransportFactor_sub_two_mul_axial`
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_isSpecialLinear`
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_self`
 - `RelativeConicArcs.AMELU.splitTorusWeylBlock_mul_splitTorusBlock`
 - `RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero`
 - `RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three`
+- `RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor`
+- `RelativeConicArcs.AMELU.systematicAssociationCoordinate_one`
+- `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff`
