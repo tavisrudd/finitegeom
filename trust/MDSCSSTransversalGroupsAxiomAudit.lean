@@ -10,7 +10,8 @@ multiplier line and nullity test, the exact fixed-party carrier dichotomies
 with their generalized Reed--Solomon and order-16464 instances, the encoder
 conversions and equal-phase rigidity imported from the companion paper, the
 systematic block orbits, the signed association coordinates, principal-minor
-identities and crossing-rank formulas, the coset and syndrome
+identities, crossing-rank formulas, and deductions from principal-minor
+reconstruction, the coset and syndrome
 geometry, the admitted-pencil quotient and its
 classifications, the Frobenius-sector divisors, the marginal-moment separator,
 the fixed-party logical phase, the four-copy separator, the transport divisor,
@@ -48,6 +49,7 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.diagonalMultiplierSpace_finrank_le_one
 #print axioms RelativeConicArcs.AMELU.diagonalMultiplierSpace_self_eq_span_one
 #print axioms RelativeConicArcs.AMELU.diagonalMultiplier_ne_zero_at
+#print axioms RelativeConicArcs.AMELU.diagonalScaleGenericLabel_bijective
 #print axioms RelativeConicArcs.AMELU.diagonallyIsodual_fixedPartyProjectiveTransversal_dichotomy
 #print axioms RelativeConicArcs.AMELU.encoderConversion_inverseTranspose_and_physical_isClifford
 #print axioms RelativeConicArcs.AMELU.encoderConversion_inverseTranspose_chosenLeg
@@ -85,6 +87,7 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.map_pencilGRSQuartic
 #print axioms RelativeConicArcs.AMELU.map_pencilZ
 #print axioms RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset
+#print axioms RelativeConicArcs.AMELU.mem_systematicRowCode_iff
 #print axioms RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor
 #print axioms RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor
 #print axioms RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_galeDual
@@ -127,12 +130,19 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_restriction_rank
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_similar_or_transpose_of_reconstruction
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff
+#print axioms RelativeConicArcs.AMELU.systematicDualCode_equivalent_of_transposeDiagonalSimilarity
 #print axioms RelativeConicArcs.AMELU.systematicGenerator_inv_minor
 #print axioms RelativeConicArcs.AMELU.systematicGenerator_minor_ne_zero_of_isMDSCode2m
 #print axioms RelativeConicArcs.AMELU.systematicMDS_inverse
+#print axioms RelativeConicArcs.AMELU.systematicRowCode_equivalent_of_diagonalSimilarity
+#print axioms RelativeConicArcs.AMELU.systematicRowCode_equivalent_or_dual_of_proportional
+#print axioms RelativeConicArcs.AMELU.systematicRowCode_map_diagonalScale
+#print axioms RelativeConicArcs.AMELU.systematicRowCode_neg_inv_transpose_eq_dualCode
+#print axioms RelativeConicArcs.AMELU.systematicRowScaling_ne_zero
 #print axioms RelativeConicArcs.AMELU.tensorWeylAction_X_equalPhaseState_eq_translated
 #print axioms RelativeConicArcs.AMELU.tensorWeylAction_Z_translatedEqualPhaseState
 #print axioms RelativeConicArcs.AMELU.tensorWeylAction_equalPhaseState_of_mem_cssLabelSpace

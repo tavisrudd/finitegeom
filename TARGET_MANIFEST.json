@@ -162,7 +162,7 @@
     "Mathlib.Topology.Irreducible",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 389,
+  "module_count": 393,
   "roots": [
     "CapGame.Affine",
     "ProjectiveCap.Binary",
@@ -700,6 +700,12 @@
       "sha256": "4667bc14a4cac24a54148468bf139f84ede1053257157d3f17fd01878b46b274"
     },
     {
+      "bytes": 4999,
+      "module": "RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence",
+      "path": "RelativeConicArcs/AMELU/MarkedSystematicCodeEquivalence.lean",
+      "sha256": "427a8d1e582695f0388f22f731089aecc2ad7f7f5d50db517026cd0127d1c46a"
+    },
+    {
       "bytes": 18114,
       "module": "RelativeConicArcs.AMELU.NonabelianExtensionInvariant",
       "path": "RelativeConicArcs/AMELU/NonabelianExtensionInvariant.lean",
@@ -752,6 +758,12 @@
       "module": "RelativeConicArcs.AMELU.PrincipalMinorColumnSelection",
       "path": "RelativeConicArcs/AMELU/PrincipalMinorColumnSelection.lean",
       "sha256": "a222b4cde753a8e71b2a76a20b9edfa9e829694559b94775a5d9d597604eedfd"
+    },
+    {
+      "bytes": 4101,
+      "module": "RelativeConicArcs.AMELU.PrincipalMinorReconstruction",
+      "path": "RelativeConicArcs/AMELU/PrincipalMinorReconstruction.lean",
+      "sha256": "bc724b1e28cea5ef70e66bc080450df57ed297dde767ccc18858019f598ec818"
     },
     {
       "bytes": 35945,
@@ -844,6 +856,12 @@
       "sha256": "ed4617d9d6295d0df4083cc83899099689d6559ff38978254a08a3ed2c49c1a3"
     },
     {
+      "bytes": 3563,
+      "module": "RelativeConicArcs.AMELU.SystematicGaleRowCode",
+      "path": "RelativeConicArcs/AMELU/SystematicGaleRowCode.lean",
+      "sha256": "a6dfd41ecdcd628bae6ae5cb68a0132588820399cb7b2e6d1496ead5501c7473"
+    },
+    {
       "bytes": 3512,
       "module": "RelativeConicArcs.AMELU.SystematicGeneratorMinors",
       "path": "RelativeConicArcs/AMELU/SystematicGeneratorMinors.lean",
@@ -854,6 +872,12 @@
       "module": "RelativeConicArcs.AMELU.SystematicMDSRank",
       "path": "RelativeConicArcs/AMELU/SystematicMDSRank.lean",
       "sha256": "5cbb3cdc9605e20ba869e159dabe9cc66adf3fbe2598986782165d6c4d90b962"
+    },
+    {
+      "bytes": 3661,
+      "module": "RelativeConicArcs.AMELU.SystematicRowScaling",
+      "path": "RelativeConicArcs/AMELU/SystematicRowScaling.lean",
+      "sha256": "8d6070cc6c1774ca6f56c61f61024a53ab70bfc29ecf06d6c6792d0553625712"
     },
     {
       "bytes": 15570,
@@ -1516,10 +1540,10 @@
       "sha256": "adf6ed01fc24771fe120a5190af3f0a9ce5956f4861ae2176dfb4f134fcb11e5"
     },
     {
-      "bytes": 8279,
+      "bytes": 8819,
       "module": "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
       "path": "RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-      "sha256": "81a7037abfb2321c6ce5618f380700b02ba0941d239fb21c3ba54aa9636ce791"
+      "sha256": "119c874b4bd79f68f7ef4528c41c9a96dd7417561140024a89c48f662898ac83"
     },
     {
       "bytes": 1416,

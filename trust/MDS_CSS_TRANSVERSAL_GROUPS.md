@@ -44,6 +44,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.MarginalAxisRigidity`
 - `RelativeConicArcs.AMELU.MarginalMoment`
 - `RelativeConicArcs.AMELU.MarginalWeylExpansion`
+- `RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence`
 - `RelativeConicArcs.AMELU.NonabelianExtensionInvariant`
 - `RelativeConicArcs.AMELU.OffDiagonalCutRank`
 - `RelativeConicArcs.AMELU.OffDiagonalUnbalancedMinor`
@@ -53,6 +54,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.PartyPermutation`
 - `RelativeConicArcs.AMELU.PencilClassification`
 - `RelativeConicArcs.AMELU.PrincipalMinorColumnSelection`
+- `RelativeConicArcs.AMELU.PrincipalMinorReconstruction`
 - `RelativeConicArcs.AMELU.ProductUnitaryAutomorphismGroup`
 - `RelativeConicArcs.AMELU.ProductUnitarySymmetry`
 - `RelativeConicArcs.AMELU.ProductUnitarySymmetryTopology`
@@ -66,8 +68,10 @@ and consists of:
 - `RelativeConicArcs.AMELU.SyndromeGeometry`
 - `RelativeConicArcs.AMELU.SystematicAssociationCutRank`
 - `RelativeConicArcs.AMELU.SystematicFrobeniusOrbit`
+- `RelativeConicArcs.AMELU.SystematicGaleRowCode`
 - `RelativeConicArcs.AMELU.SystematicGeneratorMinors`
 - `RelativeConicArcs.AMELU.SystematicMDSRank`
+- `RelativeConicArcs.AMELU.SystematicRowScaling`
 - `RelativeConicArcs.AMELU.TransportDivisor`
 - `RelativeConicArcs.AMELU.UnitaryConjugation`
 - `RelativeConicArcs.AMELU.WeylBasis`
@@ -118,9 +122,19 @@ block sizes. The normalized products are invariant under passage to the
 systematic Gale dual. For a systematic maximum-distance-separable code the
 rank of each crossing submatrix is the smaller of the two side sizes. Thus
 there is a nonzero entry across each nontrivial cut, and every cut with both
-sides of size at least two has crossing rank at least two. The manuscript uses
-these hypotheses and Loewy's theorem to classify the marked states. The closure also proves the coset and syndrome geometry of translated
-equal-phase states, the algebraic pencil quotient and its four-branch
+sides of size at least two has crossing rank at least two. For an invertible
+systematic block the code with the negative inverse transpose as its systematic
+block equals the orthogonal dual. Diagonal similarity of association matrices
+implies fixed-coordinate diagonal equivalence of their systematic codes.
+Diagonal similarity after transposition gives equivalence to the orthogonal
+dual. Assuming the principal-minor reconstruction statement of Loewy's theorem
+as an explicit premise, the closure derives this dichotomy from a common
+nonzero proportionality scalar for the signed coordinates of two systematic
+generators. It assumes MDS parameters for the first code, and the nonzero
+base coordinate forces invertibility of the comparison block. Passing from
+classical code equivalence to quantum-state equivalence uses the manuscript's
+separate argument. The closure also proves the coset and syndrome geometry of
+translated equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
 disjointness and field-automorphism equivariance, the marginal-moment algebra,
 the split-torus Weyl block relations, the cycle-polynomial factorizations of
@@ -132,10 +146,12 @@ fixed-party affine special-linear or split-torus carrier and its isodual and
 nullity dichotomies, the projective and local-Clifford classification of the
 admitted non-generalized-Reed--Solomon pencil and its local-unitary
 consequence, the fixed-party logical-phase kernel, the marginal and four-copy
-separators, and the transport determinant, rank, and orbit-geometry bridges.
-Each derives its conclusion from a structure whose fields state geometric
-propagation, orbit-recognition, or finite-certificate facts that the closure
-does not prove.
+separators, the principal-minor reconstruction implication from Loewy's theorem,
+and the transport determinant, rank, and orbit-geometry bridges.
+These interfaces state their additional inputs as ordinary theorem arguments,
+either directly or in a structure. The closure proves the deductions from
+those geometric, reconstruction, orbit-recognition, or finite-certificate
+inputs.
 
 This formal artifact does not prove the arbitrary-additive stabilizer rigidity
 theorem, the transversal Clifford no-go, the Pauli phase-correction lemma, or
@@ -190,6 +206,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.diagonalMultiplierSpace_finrank_le_one`
 - `RelativeConicArcs.AMELU.diagonalMultiplierSpace_self_eq_span_one`
 - `RelativeConicArcs.AMELU.diagonalMultiplier_ne_zero_at`
+- `RelativeConicArcs.AMELU.diagonalScaleGenericLabel_bijective`
 - `RelativeConicArcs.AMELU.diagonallyIsodual_fixedPartyProjectiveTransversal_dichotomy`
 - `RelativeConicArcs.AMELU.encoderConversion_inverseTranspose_and_physical_isClifford`
 - `RelativeConicArcs.AMELU.encoderConversion_inverseTranspose_chosenLeg`
@@ -227,6 +244,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.map_pencilGRSQuartic`
 - `RelativeConicArcs.AMELU.map_pencilZ`
 - `RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset`
+- `RelativeConicArcs.AMELU.mem_systematicRowCode_iff`
 - `RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor`
 - `RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor`
 - `RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_galeDual`
@@ -269,12 +287,19 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq`
 - `RelativeConicArcs.AMELU.systematicAssociation_restriction_rank`
+- `RelativeConicArcs.AMELU.systematicAssociation_similar_or_transpose_of_reconstruction`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff`
+- `RelativeConicArcs.AMELU.systematicDualCode_equivalent_of_transposeDiagonalSimilarity`
 - `RelativeConicArcs.AMELU.systematicGenerator_inv_minor`
 - `RelativeConicArcs.AMELU.systematicGenerator_minor_ne_zero_of_isMDSCode2m`
 - `RelativeConicArcs.AMELU.systematicMDS_inverse`
+- `RelativeConicArcs.AMELU.systematicRowCode_equivalent_of_diagonalSimilarity`
+- `RelativeConicArcs.AMELU.systematicRowCode_equivalent_or_dual_of_proportional`
+- `RelativeConicArcs.AMELU.systematicRowCode_map_diagonalScale`
+- `RelativeConicArcs.AMELU.systematicRowCode_neg_inv_transpose_eq_dualCode`
+- `RelativeConicArcs.AMELU.systematicRowScaling_ne_zero`
 - `RelativeConicArcs.AMELU.tensorWeylAction_X_equalPhaseState_eq_translated`
 - `RelativeConicArcs.AMELU.tensorWeylAction_Z_translatedEqualPhaseState`
 - `RelativeConicArcs.AMELU.tensorWeylAction_equalPhaseState_of_mem_cssLabelSpace`
