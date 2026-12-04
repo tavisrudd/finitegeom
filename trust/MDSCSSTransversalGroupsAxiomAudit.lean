@@ -11,7 +11,7 @@ with their generalized Reed--Solomon and order-16464 instances, the encoder
 conversions and equal-phase rigidity imported from the companion paper, the
 systematic block orbits, the signed association coordinates, principal-minor
 identities, crossing-rank formulas, and both directions of the
-fixed-field marked-equivalence criterion, the coset and syndrome
+fixed-field marked-equivalence criterion and its Frobenius transport, the coset and syndrome
 geometry, the admitted-pencil quotient and its
 classifications, the Frobenius-sector divisors, the marginal-moment separator,
 the fixed-party logical phase, the four-copy separator, the transport divisor,
@@ -62,6 +62,8 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced
 #print axioms RelativeConicArcs.AMELU.exists_pauliLabel_pairing_eq_dual
 #print axioms RelativeConicArcs.AMELU.exists_row_column_scaling_of_markedDiagonallyEquivalent
+#print axioms RelativeConicArcs.AMELU.fieldTwistCode_dualCode
+#print axioms RelativeConicArcs.AMELU.fieldTwistCode_systematicRowCode
 #print axioms RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus
 #print axioms RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus
 #print axioms RelativeConicArcs.AMELU.genericCSSLabel_lowerDualityShear
@@ -79,7 +81,9 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.isAME_equalPhaseState_arcKernel
 #print axioms RelativeConicArcs.AMELU.isAME_equalPhaseState_iff_isMDSCode634
 #print axioms RelativeConicArcs.AMELU.isDiagonallyIsodual_iff_finrank_eq_one
+#print axioms RelativeConicArcs.AMELU.isMDSCode2m_fieldTwistCode
 #print axioms RelativeConicArcs.AMELU.isMDSCode2m_oneLegQuantumMDSParameters
+#print axioms RelativeConicArcs.AMELU.isMDSCode2m_systematicRowCode_map
 #print axioms RelativeConicArcs.AMELU.isMDSCode634_arcKernel
 #print axioms RelativeConicArcs.AMELU.locallyUnitaryEquivalent_admitted_nonGRS_pencil_iff_pencilZ_eq
 #print axioms RelativeConicArcs.AMELU.locallyUnitaryEquivalent_equalPhaseState_implies_locallyCliffordEquivalent
@@ -89,6 +93,7 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.map_pencilGRSQuartic
 #print axioms RelativeConicArcs.AMELU.map_pencilZ
 #print axioms RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset
+#print axioms RelativeConicArcs.AMELU.mem_fieldTwistCode_iff
 #print axioms RelativeConicArcs.AMELU.mem_systematicRowCode_iff
 #print axioms RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor
 #print axioms RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor
@@ -106,6 +111,8 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.pencilGalePairing_multiplier_zero_iff
 #print axioms RelativeConicArcs.AMELU.pencilZ_eq_iff_samePencilYOrbit
 #print axioms RelativeConicArcs.AMELU.positiveSignedCyclePolynomial_factor
+#print axioms RelativeConicArcs.AMELU.primeFieldFrobeniusPower_apply
+#print axioms RelativeConicArcs.AMELU.primeFieldFrobeniusPower_bijective
 #print axioms RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_diagonal_similarity
 #print axioms RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_transpose_diagonal_similarity
 #print axioms RelativeConicArcs.AMELU.principalMinor_offDiagonal_neg_transpose
@@ -126,18 +133,27 @@ and the party-extension splitting consequences.
 #print axioms RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three
 #print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor
 #print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_galeDual_scaling
+#print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_map
 #print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_one
 #print axioms RelativeConicArcs.AMELU.systematicAssociationCoordinate_row_column_scaling
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_boundedFrobenius_iff_markedGaloisEquivalentOrDual
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_cutRank
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_cutRank_of_isMDSCode2m
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_frobeniusPower_iff_markedTwistEquivalentOrDual
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_galoisOrbit_iff_markedTwistEquivalentOrDual
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_normalizedFrobenius_iff_markedTwistEquivalentOrDual
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_primeFieldOrbit_iff_proportional
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedEquivalent_or_dual
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedTwistEquivalentOrDual
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedEquivalent
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedTwistEquivalentOrDual
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_restriction_rank
 #print axioms RelativeConicArcs.AMELU.systematicAssociation_similar_or_transpose_of_reconstruction
+#print axioms RelativeConicArcs.AMELU.systematicAssociation_twist_proportional_iff_normalized
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map
 #print axioms RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff

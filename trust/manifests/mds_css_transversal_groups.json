@@ -21,6 +21,7 @@
     "Mathlib.Data.Matrix.Mul",
     "Mathlib.Data.Nat.Choose.Basic",
     "Mathlib.Data.ZMod.Basic",
+    "Mathlib.FieldTheory.Finite.Basic",
     "Mathlib.FieldTheory.Finite.Trace",
     "Mathlib.GroupTheory.GroupExtension.Basic",
     "Mathlib.InformationTheory.Hamming",
@@ -53,7 +54,7 @@
     "Mathlib.Topology.Instances.Matrix",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 86,
+  "module_count": 92,
   "roots": [
     "RelativeConicArcs.Gates.MDSCSSTransversalGeometry"
   ],
@@ -148,6 +149,12 @@
       "module": "RelativeConicArcs.AMELU.ExtensionFieldPencil",
       "path": "RelativeConicArcs/AMELU/ExtensionFieldPencil.lean",
       "sha256": "3823eb79c5c6d21da28960a6f5a5a0f6c8ff5c8b8dac02076202e09ff0b177cf"
+    },
+    {
+      "bytes": 1157,
+      "module": "RelativeConicArcs.AMELU.FieldTwistDualCode",
+      "path": "RelativeConicArcs/AMELU/FieldTwistDualCode.lean",
+      "sha256": "aab83a5d32f1795756b9f41a317c6c3702354e4c572fc911634ab816ae3f63c1"
     },
     {
       "bytes": 12000,
@@ -270,6 +277,12 @@
       "sha256": "f70f3bca315ab37f7ebc3c03fdf9dde66b1977cd639258450da7bc1457281f53"
     },
     {
+      "bytes": 10782,
+      "module": "RelativeConicArcs.AMELU.MarkedAssociationFrobeniusOrbit",
+      "path": "RelativeConicArcs/AMELU/MarkedAssociationFrobeniusOrbit.lean",
+      "sha256": "d1bdb3f6ed3531a1586fd4462f114875b108c98960297a07f5414832f15f526f"
+    },
+    {
       "bytes": 4999,
       "module": "RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence",
       "path": "RelativeConicArcs/AMELU/MarkedSystematicCodeEquivalence.lean",
@@ -322,6 +335,12 @@
       "module": "RelativeConicArcs.AMELU.PencilClassification",
       "path": "RelativeConicArcs/AMELU/PencilClassification.lean",
       "sha256": "5644d034eaa11f3092bf314abea1626dc0f7d20300d900a0fa028b74aeb45ae2"
+    },
+    {
+      "bytes": 1548,
+      "module": "RelativeConicArcs.AMELU.PrimeFieldFrobeniusPowers",
+      "path": "RelativeConicArcs/AMELU/PrimeFieldFrobeniusPowers.lean",
+      "sha256": "fc7aa46c0b344a9199ff4ee570b4bf510dbbb6c8f141903af1e2c752eff7af08"
     },
     {
       "bytes": 2365,
@@ -408,16 +427,34 @@
       "sha256": "741306a42b20ffde8a11b7b536ac24b762b6797e03fe203dd0d55e4a5dfaf530"
     },
     {
+      "bytes": 1446,
+      "module": "RelativeConicArcs.AMELU.SystematicAssociationFieldMap",
+      "path": "RelativeConicArcs/AMELU/SystematicAssociationFieldMap.lean",
+      "sha256": "d23fb77c5b010f7537fdd467dbc72a7e909f4a938f4cd2fefc5bff838a115a5a"
+    },
+    {
       "bytes": 3280,
       "module": "RelativeConicArcs.AMELU.SystematicAssociationScaling",
       "path": "RelativeConicArcs/AMELU/SystematicAssociationScaling.lean",
       "sha256": "c959f390bcb2ffb57ef87d11b107d8b5f4626efbedd79eb35dc70252a24bcb75"
     },
     {
+      "bytes": 2274,
+      "module": "RelativeConicArcs.AMELU.SystematicCodeFieldTwist",
+      "path": "RelativeConicArcs/AMELU/SystematicCodeFieldTwist.lean",
+      "sha256": "bd976af83f9abd3b4e12d3c6ce9944ebf42f6b23d4f23c6cfaebc17cfab6f3e9"
+    },
+    {
       "bytes": 3123,
       "module": "RelativeConicArcs.AMELU.SystematicDualAssociation",
       "path": "RelativeConicArcs/AMELU/SystematicDualAssociation.lean",
       "sha256": "5d78973766c4631d320b0d5cb8910bd772308da49b0a48c06f10ed81973cbcd7"
+    },
+    {
+      "bytes": 2206,
+      "module": "RelativeConicArcs.AMELU.SystematicFieldTwistMDS",
+      "path": "RelativeConicArcs/AMELU/SystematicFieldTwistMDS.lean",
+      "sha256": "e9f6fde631d4ae23426501c9fea4132a7a994c2767c22d81fb7347372fdc14c0"
     },
     {
       "bytes": 6032,
@@ -546,10 +583,10 @@
       "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
     },
     {
-      "bytes": 9348,
+      "bytes": 10030,
       "module": "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
       "path": "RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-      "sha256": "d2d68c054e2cc799fdd23e9df32ce3204cff589e63c9dff2c5e6aee02e5b0cbe"
+      "sha256": "9be7407f17691bd8f095332fdfa37718910c2a222c07005ee575bde726a80c3f"
     },
     {
       "bytes": 24547,

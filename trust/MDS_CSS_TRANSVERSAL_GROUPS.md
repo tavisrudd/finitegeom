@@ -25,6 +25,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.Dictionary`
 - `RelativeConicArcs.AMELU.EncoderTransversal`
 - `RelativeConicArcs.AMELU.ExtensionFieldPencil`
+- `RelativeConicArcs.AMELU.FieldTwistDualCode`
 - `RelativeConicArcs.AMELU.FourCopyContraction`
 - `RelativeConicArcs.AMELU.FourMarginalDiagonal`
 - `RelativeConicArcs.AMELU.FourMarginalIntertwining`
@@ -45,6 +46,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.MarginalMoment`
 - `RelativeConicArcs.AMELU.MarginalWeylExpansion`
 - `RelativeConicArcs.AMELU.MarkedAssociationClassification`
+- `RelativeConicArcs.AMELU.MarkedAssociationFrobeniusOrbit`
 - `RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence`
 - `RelativeConicArcs.AMELU.NonabelianExtensionInvariant`
 - `RelativeConicArcs.AMELU.OffDiagonalCutRank`
@@ -54,6 +56,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.PartyExtensionSplitting`
 - `RelativeConicArcs.AMELU.PartyPermutation`
 - `RelativeConicArcs.AMELU.PencilClassification`
+- `RelativeConicArcs.AMELU.PrimeFieldFrobeniusPowers`
 - `RelativeConicArcs.AMELU.PrincipalMinorColumnSelection`
 - `RelativeConicArcs.AMELU.PrincipalMinorReconstruction`
 - `RelativeConicArcs.AMELU.ProductUnitaryAutomorphismGroup`
@@ -68,8 +71,11 @@ and consists of:
 - `RelativeConicArcs.AMELU.SubsystemWeylBasis`
 - `RelativeConicArcs.AMELU.SyndromeGeometry`
 - `RelativeConicArcs.AMELU.SystematicAssociationCutRank`
+- `RelativeConicArcs.AMELU.SystematicAssociationFieldMap`
 - `RelativeConicArcs.AMELU.SystematicAssociationScaling`
+- `RelativeConicArcs.AMELU.SystematicCodeFieldTwist`
 - `RelativeConicArcs.AMELU.SystematicDualAssociation`
+- `RelativeConicArcs.AMELU.SystematicFieldTwistMDS`
 - `RelativeConicArcs.AMELU.SystematicFrobeniusOrbit`
 - `RelativeConicArcs.AMELU.SystematicGaleRowCode`
 - `RelativeConicArcs.AMELU.SystematicGeneratorMinors`
@@ -144,7 +150,18 @@ first block. Neither implication from code equivalence uses MDS parameters,
 a half-length bound, or principal-minor reconstruction. Together with the
 conditional forward implication, they give a fixed-field equivalence for a
 first systematic MDS code of half-length at least two, with arbitrary
-second systematic block. Passing from classical code equivalence to quantum-state
+second systematic block. Applying one field automorphism to a systematic
+block transports both its signed association coordinates and its row code
+coordinatewise. The marked criterion then compares code equivalence up to
+Euclidean duality with proportionality of the signed coordinates after
+applying that same field automorphism. Coordinatewise field twists preserve
+the MDS parameters and commute with Euclidean duality. In a finite field of characteristic `p` and degree
+`e` over its prime field, the automorphisms are exactly the powers
+`x ↦ x^(p^j)` for `0 ≤ j < e`. The finite-field criterion tests equality
+of normalized coordinates after one of these powers, with a single
+exponent for the entire vector. Over the prime field the only power in
+this range is the identity. Passing from classical code
+equivalence to quantum-state
 equivalence uses the manuscript's separate argument. The closure also proves the coset and syndrome geometry of
 translated equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
@@ -231,6 +248,8 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced`
 - `RelativeConicArcs.AMELU.exists_pauliLabel_pairing_eq_dual`
 - `RelativeConicArcs.AMELU.exists_row_column_scaling_of_markedDiagonallyEquivalent`
+- `RelativeConicArcs.AMELU.fieldTwistCode_dualCode`
+- `RelativeConicArcs.AMELU.fieldTwistCode_systematicRowCode`
 - `RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus`
 - `RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus`
 - `RelativeConicArcs.AMELU.genericCSSLabel_lowerDualityShear`
@@ -248,7 +267,9 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.isAME_equalPhaseState_arcKernel`
 - `RelativeConicArcs.AMELU.isAME_equalPhaseState_iff_isMDSCode634`
 - `RelativeConicArcs.AMELU.isDiagonallyIsodual_iff_finrank_eq_one`
+- `RelativeConicArcs.AMELU.isMDSCode2m_fieldTwistCode`
 - `RelativeConicArcs.AMELU.isMDSCode2m_oneLegQuantumMDSParameters`
+- `RelativeConicArcs.AMELU.isMDSCode2m_systematicRowCode_map`
 - `RelativeConicArcs.AMELU.isMDSCode634_arcKernel`
 - `RelativeConicArcs.AMELU.locallyUnitaryEquivalent_admitted_nonGRS_pencil_iff_pencilZ_eq`
 - `RelativeConicArcs.AMELU.locallyUnitaryEquivalent_equalPhaseState_implies_locallyCliffordEquivalent`
@@ -258,6 +279,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.map_pencilGRSQuartic`
 - `RelativeConicArcs.AMELU.map_pencilZ`
 - `RelativeConicArcs.AMELU.mem_cssSupportedLabelSpace_iff_support_subset`
+- `RelativeConicArcs.AMELU.mem_fieldTwistCode_iff`
 - `RelativeConicArcs.AMELU.mem_systematicRowCode_iff`
 - `RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor`
 - `RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor`
@@ -275,6 +297,8 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.pencilGalePairing_multiplier_zero_iff`
 - `RelativeConicArcs.AMELU.pencilZ_eq_iff_samePencilYOrbit`
 - `RelativeConicArcs.AMELU.positiveSignedCyclePolynomial_factor`
+- `RelativeConicArcs.AMELU.primeFieldFrobeniusPower_apply`
+- `RelativeConicArcs.AMELU.primeFieldFrobeniusPower_bijective`
 - `RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_diagonal_similarity`
 - `RelativeConicArcs.AMELU.principalMinor_eq_map_of_entrywise_transpose_diagonal_similarity`
 - `RelativeConicArcs.AMELU.principalMinor_offDiagonal_neg_transpose`
@@ -295,18 +319,27 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_galeDual_scaling`
+- `RelativeConicArcs.AMELU.systematicAssociationCoordinate_map`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_one`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_row_column_scaling`
+- `RelativeConicArcs.AMELU.systematicAssociation_boundedFrobenius_iff_markedGaloisEquivalentOrDual`
 - `RelativeConicArcs.AMELU.systematicAssociation_cutRank`
 - `RelativeConicArcs.AMELU.systematicAssociation_cutRank_of_isMDSCode2m`
 - `RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut`
+- `RelativeConicArcs.AMELU.systematicAssociation_frobeniusPower_iff_markedTwistEquivalentOrDual`
+- `RelativeConicArcs.AMELU.systematicAssociation_galoisOrbit_iff_markedTwistEquivalentOrDual`
 - `RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut`
+- `RelativeConicArcs.AMELU.systematicAssociation_normalizedFrobenius_iff_markedTwistEquivalentOrDual`
+- `RelativeConicArcs.AMELU.systematicAssociation_primeFieldOrbit_iff_proportional`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedEquivalent_or_dual`
+- `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedTwistEquivalentOrDual`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedEquivalent`
+- `RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedTwistEquivalentOrDual`
 - `RelativeConicArcs.AMELU.systematicAssociation_restriction_rank`
 - `RelativeConicArcs.AMELU.systematicAssociation_similar_or_transpose_of_reconstruction`
+- `RelativeConicArcs.AMELU.systematicAssociation_twist_proportional_iff_normalized`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff`
