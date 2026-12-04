@@ -45,6 +45,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.MarginalMoment`
 - `RelativeConicArcs.AMELU.MarginalWeylExpansion`
 - `RelativeConicArcs.AMELU.NonabelianExtensionInvariant`
+- `RelativeConicArcs.AMELU.OffDiagonalCutRank`
 - `RelativeConicArcs.AMELU.OffDiagonalUnbalancedMinor`
 - `RelativeConicArcs.AMELU.OrderedFourConjugation`
 - `RelativeConicArcs.AMELU.PartialTraceCovariance`
@@ -63,7 +64,10 @@ and consists of:
 - `RelativeConicArcs.AMELU.SubsystemConjugation`
 - `RelativeConicArcs.AMELU.SubsystemWeylBasis`
 - `RelativeConicArcs.AMELU.SyndromeGeometry`
+- `RelativeConicArcs.AMELU.SystematicAssociationCutRank`
 - `RelativeConicArcs.AMELU.SystematicFrobeniusOrbit`
+- `RelativeConicArcs.AMELU.SystematicGeneratorMinors`
+- `RelativeConicArcs.AMELU.SystematicMDSRank`
 - `RelativeConicArcs.AMELU.TransportDivisor`
 - `RelativeConicArcs.AMELU.UnitaryConjugation`
 - `RelativeConicArcs.AMELU.WeylBasis`
@@ -111,8 +115,11 @@ and its inverse. The signed products depend only on the chosen column subset.
 Proportionality of the products by one common nonzero scalar is equivalent to
 equality of all principal minors, including the vanishing minors with unequal
 block sizes. The normalized products are invariant under passage to the
-systematic Gale dual. The manuscript uses this bridge and Loewy's theorem to
-classify the marked states. The closure also proves the coset and syndrome geometry of translated
+systematic Gale dual. For a systematic maximum-distance-separable code the
+rank of each crossing submatrix is the smaller of the two side sizes. Thus
+there is a nonzero entry across each nontrivial cut, and every cut with both
+sides of size at least two has crossing rank at least two. The manuscript uses
+these hypotheses and Loewy's theorem to classify the marked states. The closure also proves the coset and syndrome geometry of translated
 equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
 disjointness and field-automorphism equivariance, the marginal-moment algebra,
@@ -242,6 +249,8 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.projectivelyEquivalent_equalPhaseState_locallyCliffordEquivalent`
 - `RelativeConicArcs.AMELU.q13_zFour_not_locallyUnitaryEquivalent_zTwelve`
 - `RelativeConicArcs.AMELU.rankFourMultiplicity_eq_sixty_add_concurrency`
+- `RelativeConicArcs.AMELU.rank_offDiagonal_restriction`
+- `RelativeConicArcs.AMELU.rank_submatrix_eq_min_of_totallyNonsingular`
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_axial_of_charSeven`
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_three_factors`
 - `RelativeConicArcs.AMELU.reducedTransportDivisor_eq_zero_iff_z`
@@ -254,13 +263,22 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_one`
+- `RelativeConicArcs.AMELU.systematicAssociation_cutRank`
+- `RelativeConicArcs.AMELU.systematicAssociation_cutRank_of_isMDSCode2m`
+- `RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut`
+- `RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq`
+- `RelativeConicArcs.AMELU.systematicAssociation_restriction_rank`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_map_eq_iff`
+- `RelativeConicArcs.AMELU.systematicGenerator_inv_minor`
+- `RelativeConicArcs.AMELU.systematicGenerator_minor_ne_zero_of_isMDSCode2m`
+- `RelativeConicArcs.AMELU.systematicMDS_inverse`
 - `RelativeConicArcs.AMELU.tensorWeylAction_X_equalPhaseState_eq_translated`
 - `RelativeConicArcs.AMELU.tensorWeylAction_Z_translatedEqualPhaseState`
 - `RelativeConicArcs.AMELU.tensorWeylAction_equalPhaseState_of_mem_cssLabelSpace`
+- `RelativeConicArcs.AMELU.totallyNonsingular_of_systematicMDS`
 - `RelativeConicArcs.AMELU.translatedEqualPhaseState_eq_iff`
 - `RelativeConicArcs.AMELU.twistedPencilGaleDivisor_refl`
 - `RelativeConicArcs.AMELU.twistedPencil_sectors_disjoint`
