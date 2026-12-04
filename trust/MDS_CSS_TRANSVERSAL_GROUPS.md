@@ -44,6 +44,7 @@ and consists of:
 - `RelativeConicArcs.AMELU.MarginalAxisRigidity`
 - `RelativeConicArcs.AMELU.MarginalMoment`
 - `RelativeConicArcs.AMELU.MarginalWeylExpansion`
+- `RelativeConicArcs.AMELU.MarkedAssociationClassification`
 - `RelativeConicArcs.AMELU.MarkedSystematicCodeEquivalence`
 - `RelativeConicArcs.AMELU.NonabelianExtensionInvariant`
 - `RelativeConicArcs.AMELU.OffDiagonalCutRank`
@@ -67,11 +68,14 @@ and consists of:
 - `RelativeConicArcs.AMELU.SubsystemWeylBasis`
 - `RelativeConicArcs.AMELU.SyndromeGeometry`
 - `RelativeConicArcs.AMELU.SystematicAssociationCutRank`
+- `RelativeConicArcs.AMELU.SystematicAssociationScaling`
+- `RelativeConicArcs.AMELU.SystematicDualAssociation`
 - `RelativeConicArcs.AMELU.SystematicFrobeniusOrbit`
 - `RelativeConicArcs.AMELU.SystematicGaleRowCode`
 - `RelativeConicArcs.AMELU.SystematicGeneratorMinors`
 - `RelativeConicArcs.AMELU.SystematicMDSRank`
 - `RelativeConicArcs.AMELU.SystematicRowScaling`
+- `RelativeConicArcs.AMELU.SystematicRowScalingConverse`
 - `RelativeConicArcs.AMELU.TransportDivisor`
 - `RelativeConicArcs.AMELU.UnitaryConjugation`
 - `RelativeConicArcs.AMELU.WeylBasis`
@@ -131,9 +135,17 @@ dual. Assuming the principal-minor reconstruction statement of Loewy's theorem
 as an explicit premise, the closure derives this dichotomy from a common
 nonzero proportionality scalar for the signed coordinates of two systematic
 generators. It assumes MDS parameters for the first code, and the nonzero
-base coordinate forces invertibility of the comparison block. Passing from
-classical code equivalence to quantum-state equivalence uses the manuscript's
-separate argument. The closure also proves the coset and syndrome geometry of
+base coordinate forces invertibility of the comparison block. Conversely,
+marked diagonal equivalence of the row codes makes all signed association
+coordinates proportional by a common nonzero scalar, even for singular
+systematic blocks. Equivalence to the Euclidean dual gives the same
+proportionality, with the equivalence itself forcing invertibility of the
+first block. Neither implication from code equivalence uses MDS parameters,
+a half-length bound, or principal-minor reconstruction. Together with the
+conditional forward implication, they give a fixed-field equivalence for a
+first systematic MDS code of half-length at least two, with arbitrary
+second systematic block. Passing from classical code equivalence to quantum-state
+equivalence uses the manuscript's separate argument. The closure also proves the coset and syndrome geometry of
 translated equal-phase states, the algebraic pencil quotient and its four-branch
 reduction, the Frobenius-sector divisors of the twisted pencil with their
 disjointness and field-automorphism equivariance, the marginal-moment algebra,
@@ -197,6 +209,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.contractionMatchingRank_normalizeContractionPattern`
 - `RelativeConicArcs.AMELU.contractionRankOrbitSum_permuteContractionPattern`
 - `RelativeConicArcs.AMELU.cssLabelSpace_isPauliLagrangian`
+- `RelativeConicArcs.AMELU.det_ne_zero_of_markedDualCode_equivalent`
 - `RelativeConicArcs.AMELU.det_principalColumnSelection`
 - `RelativeConicArcs.AMELU.det_splitColumnMatrix`
 - `RelativeConicArcs.AMELU.diagonalDualityMultiplierSpace_finrank_eq_zero_or_one`
@@ -217,6 +230,7 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_iff_balanced`
 - `RelativeConicArcs.AMELU.exists_associationExchangeIndices_eq_of_balanced`
 - `RelativeConicArcs.AMELU.exists_pauliLabel_pairing_eq_dual`
+- `RelativeConicArcs.AMELU.exists_row_column_scaling_of_markedDiagonallyEquivalent`
 - `RelativeConicArcs.AMELU.fixedPartyKernel_eq_specialLinear_or_splitTorus`
 - `RelativeConicArcs.AMELU.fixedPartyProjectiveTransversal_eq_affineSpecialLinear_or_splitTorus`
 - `RelativeConicArcs.AMELU.genericCSSLabel_lowerDualityShear`
@@ -280,12 +294,17 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.AMELU.stateInnerProduct_translatedEqualPhaseState_eq_zero`
 - `RelativeConicArcs.AMELU.supportedArcSyndrome_bijective_of_card_three`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_eq_det_mul_principalMinor`
+- `RelativeConicArcs.AMELU.systematicAssociationCoordinate_galeDual_scaling`
 - `RelativeConicArcs.AMELU.systematicAssociationCoordinate_one`
+- `RelativeConicArcs.AMELU.systematicAssociationCoordinate_row_column_scaling`
 - `RelativeConicArcs.AMELU.systematicAssociation_cutRank`
 - `RelativeConicArcs.AMELU.systematicAssociation_cutRank_of_isMDSCode2m`
 - `RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut`
 - `RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut`
+- `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedEquivalent_or_dual`
 - `RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq`
+- `RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent`
+- `RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedEquivalent`
 - `RelativeConicArcs.AMELU.systematicAssociation_restriction_rank`
 - `RelativeConicArcs.AMELU.systematicAssociation_similar_or_transpose_of_reconstruction`
 - `RelativeConicArcs.AMELU.systematicCrossRatios_eq_iff`
