@@ -1,0 +1,86 @@
+{
+  "external_imports": [
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
+    "Mathlib.Analysis.Calculus.Deriv.Comp",
+    "Mathlib.Analysis.Matrix.Normed",
+    "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+    "Mathlib.Analysis.RCLike.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+    "Mathlib.Data.Complex.Basic",
+    "Mathlib.Data.Complex.BigOperators",
+    "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+    "Mathlib.LinearAlgebra.Matrix.Hermitian",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Ring"
+  ],
+  "module_count": 10,
+  "roots": [
+    "RelativeConicArcs.Gates.AMELUTwoUniformRigidity"
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "bytes": 9935,
+      "module": "RelativeConicArcs.AMELU.ApproximateSymmetryDecomposition",
+      "path": "RelativeConicArcs/AMELU/ApproximateSymmetryDecomposition.lean",
+      "sha256": "7885c8f85b4d0a4ce64b92e6179cdb58f01fabaff20304596bf9674cf410c025"
+    },
+    {
+      "bytes": 4162,
+      "module": "RelativeConicArcs.AMELU.EncodedPhaseResidual",
+      "path": "RelativeConicArcs/AMELU/EncodedPhaseResidual.lean",
+      "sha256": "3e7bdf7757a90efcf908a2d914f4b2d2897e57c6cc551bad49a9316f7babcfca"
+    },
+    {
+      "bytes": 4599,
+      "module": "RelativeConicArcs.AMELU.LocalGeneratorDecomposition",
+      "path": "RelativeConicArcs/AMELU/LocalGeneratorDecomposition.lean",
+      "sha256": "a668b7800d9632736b098cd8270dee3900527b7e72b8ca63b3a439e2d6d8b547"
+    },
+    {
+      "bytes": 8689,
+      "module": "RelativeConicArcs.AMELU.ProductUnitaryExponential",
+      "path": "RelativeConicArcs/AMELU/ProductUnitaryExponential.lean",
+      "sha256": "e27a0f435b4510656bb5544ca585be2b5d197dc976bacd1eee25b7e7ac624fb7"
+    },
+    {
+      "bytes": 7875,
+      "module": "RelativeConicArcs.AMELU.RelativeIntertwinerDecomposition",
+      "path": "RelativeConicArcs/AMELU/RelativeIntertwinerDecomposition.lean",
+      "sha256": "1e267ce1e96c64c040f1b0cfc61d03aa4101ea85d1006f69b90a0b88abb90e4c"
+    },
+    {
+      "bytes": 11185,
+      "module": "RelativeConicArcs.AMELU.SiteOperators",
+      "path": "RelativeConicArcs/AMELU/SiteOperators.lean",
+      "sha256": "2c7874c65629cda033f0a44147c991e49d7078949c02f8c69b56558e59f1c7fe"
+    },
+    {
+      "bytes": 6750,
+      "module": "RelativeConicArcs.AMELU.TwoUniformDiscreteness",
+      "path": "RelativeConicArcs/AMELU/TwoUniformDiscreteness.lean",
+      "sha256": "1ae66c418476b968871883e95054793bc73190ad714477985df61c25e576aa7f"
+    },
+    {
+      "bytes": 14827,
+      "module": "RelativeConicArcs.AMELU.TwoUniformIsometry",
+      "path": "RelativeConicArcs/AMELU/TwoUniformIsometry.lean",
+      "sha256": "68c9ed8a68a4e21662db0b259eefff94c586ad26a56d32c4d7917ef7d3df173d"
+    },
+    {
+      "bytes": 4538,
+      "module": "RelativeConicArcs.AMELU.TwoUniformProductSymmetry",
+      "path": "RelativeConicArcs/AMELU/TwoUniformProductSymmetry.lean",
+      "sha256": "a94f5d19ce9e5e7962f0f72cc635a51939d9f401694a30cd1266276e898aa905"
+    },
+    {
+      "bytes": 964,
+      "module": "RelativeConicArcs.Gates.AMELUTwoUniformRigidity",
+      "path": "RelativeConicArcs/Gates/AMELUTwoUniformRigidity.lean",
+      "sha256": "6ecd6472b9c6cef6e4cc21c99d74be3cef054fdadf381d397a63778b9aea2405"
+    }
+  ]
+}

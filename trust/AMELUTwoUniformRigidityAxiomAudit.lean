@@ -1,0 +1,34 @@
+import RelativeConicArcs.Gates.AMELUTwoUniformRigidity
+
+/-!
+# Axiom audit for two-uniform rigidity
+
+The declarations below cover the second moment, product exponentials,
+ray symmetries, conditional decompositions, leakage and encoded phase error.
+-/
+
+#print axioms RelativeConicArcs.AMELU.Multipartite.IsRayIntertwiner.mul_symmetry
+#print axioms RelativeConicArcs.AMELU.Multipartite.IsUnitaryOperator.mul
+#print axioms RelativeConicArcs.AMELU.Multipartite.approximate_decomposition
+#print axioms RelativeConicArcs.AMELU.Multipartite.defectSq_mul_symmetry
+#print axioms RelativeConicArcs.AMELU.Multipartite.defectSq_symmetry_mul
+#print axioms RelativeConicArcs.AMELU.Multipartite.eq_zero_of_localGeneratorSum_mulVec_eq_zero
+#print axioms RelativeConicArcs.AMELU.Multipartite.eq_zero_of_stateInner_self_eq_zero
+#print axioms RelativeConicArcs.AMELU.Multipartite.exp_siteOperator
+#print axioms RelativeConicArcs.AMELU.Multipartite.intertwinerDefectSq_intertwiner_mul
+#print axioms RelativeConicArcs.AMELU.Multipartite.localGeneratorSum_eq_traceless_add_scalar
+#print axioms RelativeConicArcs.AMELU.Multipartite.localGeneratorSum_eq_zero_of_ray_invariant
+#print axioms RelativeConicArcs.AMELU.Multipartite.localGenerator_eq_zero_of_ray_invariant
+#print axioms RelativeConicArcs.AMELU.Multipartite.rayIntertwiner_eigenvalue
+#print axioms RelativeConicArcs.AMELU.Multipartite.raySymmetry_eigenvalue
+#print axioms RelativeConicArcs.AMELU.Multipartite.relative_approximate_decomposition
+#print axioms RelativeConicArcs.AMELU.Multipartite.stateInner_localGeneratorSum_mulVec
+#print axioms RelativeConicArcs.AMELU.Multipartite.stateInner_self_localGeneratorSum_mulVec
+#print axioms RelativeConicArcs.AMELU.Multipartite.tensorOperator_eq_noncommProd
+#print axioms RelativeConicArcs.AMELU.Multipartite.tensorOperator_exp
+#print axioms RelativeConicArcs.AMELU.Multipartite.tensorOperator_exp_eq_exp_traceless_add_scalar
+#print axioms RelativeConicArcs.AMELU.Multipartite.tensorOperator_mul
+#print axioms RelativeConicArcs.AMELU.Multipartite.tracelessPart_eq_zero_of_productUnitary_ray_invariant
+#print axioms RelativeConicArcs.AMELU.norm_phaseResidual_le_generator
+#print axioms RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram
+#print axioms RelativeConicArcs.AMELU.singularValue_leakage_sandwich

@@ -1,0 +1,176 @@
+# Trust boundary for local generators and rigidity of two-uniform states.
+
+schema_version = 1
+area = "ame_lu_two_uniform"
+manifest = "trust/AME_LU_TWO_UNIFORM.md"
+
+owns = [
+  "RelativeConicArcs.AMELU.ApproximateSymmetryDecomposition",
+  "RelativeConicArcs.AMELU.EncodedPhaseResidual",
+  "RelativeConicArcs.AMELU.LocalGeneratorDecomposition",
+  "RelativeConicArcs.AMELU.ProductUnitaryExponential",
+  "RelativeConicArcs.AMELU.RelativeIntertwinerDecomposition",
+  "RelativeConicArcs.AMELU.SiteOperators",
+  "RelativeConicArcs.AMELU.TwoUniformDiscreteness",
+  "RelativeConicArcs.AMELU.TwoUniformIsometry",
+  "RelativeConicArcs.AMELU.TwoUniformProductSymmetry",
+  "RelativeConicArcs.Gates.AMELUTwoUniformRigidity",
+]
+
+permitted_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[gate]]
+module = "RelativeConicArcs.Gates.AMELUTwoUniformRigidity"
+terminals = [
+  "RelativeConicArcs.AMELU.Multipartite.IsRayIntertwiner.mul_symmetry",
+  "RelativeConicArcs.AMELU.Multipartite.IsUnitaryOperator.mul",
+  "RelativeConicArcs.AMELU.Multipartite.approximate_decomposition",
+  "RelativeConicArcs.AMELU.Multipartite.defectSq_mul_symmetry",
+  "RelativeConicArcs.AMELU.Multipartite.defectSq_symmetry_mul",
+  "RelativeConicArcs.AMELU.Multipartite.eq_zero_of_localGeneratorSum_mulVec_eq_zero",
+  "RelativeConicArcs.AMELU.Multipartite.eq_zero_of_stateInner_self_eq_zero",
+  "RelativeConicArcs.AMELU.Multipartite.exp_siteOperator",
+  "RelativeConicArcs.AMELU.Multipartite.intertwinerDefectSq_intertwiner_mul",
+  "RelativeConicArcs.AMELU.Multipartite.localGeneratorSum_eq_traceless_add_scalar",
+  "RelativeConicArcs.AMELU.Multipartite.localGeneratorSum_eq_zero_of_ray_invariant",
+  "RelativeConicArcs.AMELU.Multipartite.localGenerator_eq_zero_of_ray_invariant",
+  "RelativeConicArcs.AMELU.Multipartite.rayIntertwiner_eigenvalue",
+  "RelativeConicArcs.AMELU.Multipartite.raySymmetry_eigenvalue",
+  "RelativeConicArcs.AMELU.Multipartite.relative_approximate_decomposition",
+  "RelativeConicArcs.AMELU.Multipartite.stateInner_localGeneratorSum_mulVec",
+  "RelativeConicArcs.AMELU.Multipartite.stateInner_self_localGeneratorSum_mulVec",
+  "RelativeConicArcs.AMELU.Multipartite.tensorOperator_eq_noncommProd",
+  "RelativeConicArcs.AMELU.Multipartite.tensorOperator_exp",
+  "RelativeConicArcs.AMELU.Multipartite.tensorOperator_exp_eq_exp_traceless_add_scalar",
+  "RelativeConicArcs.AMELU.Multipartite.tensorOperator_mul",
+  "RelativeConicArcs.AMELU.Multipartite.tracelessPart_eq_zero_of_productUnitary_ray_invariant",
+  "RelativeConicArcs.AMELU.norm_phaseResidual_le_generator",
+  "RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram",
+  "RelativeConicArcs.AMELU.singularValue_leakage_sandwich",
+]
+coverage_rule = "closure"
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.IsRayIntertwiner.mul_symmetry"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.IsUnitaryOperator.mul"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.approximate_decomposition"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.defectSq_mul_symmetry"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.defectSq_symmetry_mul"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.eq_zero_of_localGeneratorSum_mulVec_eq_zero"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.eq_zero_of_stateInner_self_eq_zero"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.exp_siteOperator"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.intertwinerDefectSq_intertwiner_mul"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.localGeneratorSum_eq_traceless_add_scalar"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.localGeneratorSum_eq_zero_of_ray_invariant"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.localGenerator_eq_zero_of_ray_invariant"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.rayIntertwiner_eigenvalue"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.raySymmetry_eigenvalue"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.relative_approximate_decomposition"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.stateInner_localGeneratorSum_mulVec"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.stateInner_self_localGeneratorSum_mulVec"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.tensorOperator_eq_noncommProd"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.tensorOperator_exp"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.tensorOperator_exp_eq_exp_traceless_add_scalar"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.tensorOperator_mul"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.Multipartite.tracelessPart_eq_zero_of_productUnitary_ray_invariant"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.norm_phaseResidual_le_generator"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.opNorm_encodedPhaseResidual_le_of_scalar_gram"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.AMELU.singularValue_leakage_sandwich"
+gates = ["RelativeConicArcs.Gates.AMELUTwoUniformRigidity"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]

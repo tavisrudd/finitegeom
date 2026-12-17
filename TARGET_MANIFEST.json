@@ -29,11 +29,16 @@
     "Mathlib.Analysis.CStarAlgebra.Matrix",
     "Mathlib.Analysis.Calculus.Deriv.Add",
     "Mathlib.Analysis.Calculus.Deriv.Basic",
+    "Mathlib.Analysis.Calculus.Deriv.Comp",
     "Mathlib.Analysis.Calculus.Deriv.Mul",
     "Mathlib.Analysis.Complex.Circle",
     "Mathlib.Analysis.Complex.Exponential",
+    "Mathlib.Analysis.Matrix.Normed",
+    "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
     "Mathlib.Analysis.Normed.Module.Connected",
+    "Mathlib.Analysis.RCLike.Basic",
     "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
     "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
     "Mathlib.Analysis.SpecialFunctions.Pow.Real",
     "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
@@ -43,6 +48,7 @@
     "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
     "Mathlib.Combinatorics.SimpleGraph.DeleteEdges",
     "Mathlib.Data.Complex.Basic",
+    "Mathlib.Data.Complex.BigOperators",
     "Mathlib.Data.ENat.Lattice",
     "Mathlib.Data.Fin.Tuple.Basic",
     "Mathlib.Data.Fin.VecNotation",
@@ -117,6 +123,7 @@
     "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
     "Mathlib.LinearAlgebra.Matrix.DotProduct",
     "Mathlib.LinearAlgebra.Matrix.Dual",
+    "Mathlib.LinearAlgebra.Matrix.Hermitian",
     "Mathlib.LinearAlgebra.Matrix.Kronecker",
     "Mathlib.LinearAlgebra.Matrix.Nondegenerate",
     "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
@@ -152,6 +159,7 @@
     "Mathlib.RingTheory.Polynomial.Basic",
     "Mathlib.RingTheory.Trace.Basic",
     "Mathlib.Tactic",
+    "Mathlib.Tactic.FieldSimp",
     "Mathlib.Tactic.FinCases",
     "Mathlib.Tactic.Linarith",
     "Mathlib.Tactic.LinearCombination",
@@ -163,7 +171,7 @@
     "Mathlib.Topology.Irreducible",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 408,
+  "module_count": 417,
   "roots": [
     "CapGame.Affine",
     "ProjectiveCap.Binary",
@@ -171,6 +179,7 @@
     "ProjectiveCap.PlaneOutcome",
     "RelativeConicArcs.Gates.AMELUAggregate",
     "RelativeConicArcs.Gates.AMELUAggregateAxioms",
+    "RelativeConicArcs.Gates.AMELUTwoUniformRigidity",
     "RelativeConicArcs.Gates.ArcsCompleteOutsideConic",
     "RelativeConicArcs.Gates.ArcsCompleteOutsideConicAdditions",
     "RelativeConicArcs.Gates.ClebschArithmeticGluing",
@@ -503,6 +512,12 @@
       "sha256": "be61eda7439d0caf7de6e897c9c71977659cea4378159359f705865bf1c473a3"
     },
     {
+      "bytes": 9935,
+      "module": "RelativeConicArcs.AMELU.ApproximateSymmetryDecomposition",
+      "path": "RelativeConicArcs/AMELU/ApproximateSymmetryDecomposition.lean",
+      "sha256": "7885c8f85b4d0a4ce64b92e6179cdb58f01fabaff20304596bf9674cf410c025"
+    },
+    {
       "bytes": 8172,
       "module": "RelativeConicArcs.AMELU.AssociationPrincipalMinor",
       "path": "RelativeConicArcs/AMELU/AssociationPrincipalMinor.lean",
@@ -701,6 +716,12 @@
       "sha256": "7eb1ae02bfbfe10d47d6d742e7ff0a699104a1536cd8052a9eca420f0611978b"
     },
     {
+      "bytes": 4599,
+      "module": "RelativeConicArcs.AMELU.LocalGeneratorDecomposition",
+      "path": "RelativeConicArcs/AMELU/LocalGeneratorDecomposition.lean",
+      "sha256": "a668b7800d9632736b098cd8270dee3900527b7e72b8ca63b3a439e2d6d8b547"
+    },
+    {
       "bytes": 6334,
       "module": "RelativeConicArcs.AMELU.LogicalPhase",
       "path": "RelativeConicArcs/AMELU/LogicalPhase.lean",
@@ -827,6 +848,12 @@
       "sha256": "e6e5e431e6511d459edb1299b11d81d68c54ae1d825a39be2ebd3c18639efecf"
     },
     {
+      "bytes": 8689,
+      "module": "RelativeConicArcs.AMELU.ProductUnitaryExponential",
+      "path": "RelativeConicArcs/AMELU/ProductUnitaryExponential.lean",
+      "sha256": "e27a0f435b4510656bb5544ca585be2b5d197dc976bacd1eee25b7e7ac624fb7"
+    },
+    {
       "bytes": 13981,
       "module": "RelativeConicArcs.AMELU.ProductUnitarySymmetry",
       "path": "RelativeConicArcs/AMELU/ProductUnitarySymmetry.lean",
@@ -851,10 +878,22 @@
       "sha256": "2f44c1923f0c63230b4fd12ea47379636d1c734718a24536447f2288a343ed71"
     },
     {
+      "bytes": 7875,
+      "module": "RelativeConicArcs.AMELU.RelativeIntertwinerDecomposition",
+      "path": "RelativeConicArcs/AMELU/RelativeIntertwinerDecomposition.lean",
+      "sha256": "1e267ce1e96c64c040f1b0cfc61d03aa4101ea85d1006f69b90a0b88abb90e4c"
+    },
+    {
       "bytes": 2713,
       "module": "RelativeConicArcs.AMELU.SignedComplementaryMinors",
       "path": "RelativeConicArcs/AMELU/SignedComplementaryMinors.lean",
       "sha256": "adad7208e191a132a566652e736fb8b0aa4ae31a8c69b4522742a3a43a69d8dd"
+    },
+    {
+      "bytes": 11185,
+      "module": "RelativeConicArcs.AMELU.SiteOperators",
+      "path": "RelativeConicArcs/AMELU/SiteOperators.lean",
+      "sha256": "2c7874c65629cda033f0a44147c991e49d7078949c02f8c69b56558e59f1c7fe"
     },
     {
       "bytes": 33023,
@@ -975,6 +1014,24 @@
       "module": "RelativeConicArcs.AMELU.TransportDivisor",
       "path": "RelativeConicArcs/AMELU/TransportDivisor.lean",
       "sha256": "70cd0db6d3026d0d0ae0ed39d78da8f9cc89aaa8f3d829b4583f07414fece42b"
+    },
+    {
+      "bytes": 6750,
+      "module": "RelativeConicArcs.AMELU.TwoUniformDiscreteness",
+      "path": "RelativeConicArcs/AMELU/TwoUniformDiscreteness.lean",
+      "sha256": "1ae66c418476b968871883e95054793bc73190ad714477985df61c25e576aa7f"
+    },
+    {
+      "bytes": 14827,
+      "module": "RelativeConicArcs.AMELU.TwoUniformIsometry",
+      "path": "RelativeConicArcs/AMELU/TwoUniformIsometry.lean",
+      "sha256": "68c9ed8a68a4e21662db0b259eefff94c586ad26a56d32c4d7917ef7d3df173d"
+    },
+    {
+      "bytes": 4538,
+      "module": "RelativeConicArcs.AMELU.TwoUniformProductSymmetry",
+      "path": "RelativeConicArcs/AMELU/TwoUniformProductSymmetry.lean",
+      "sha256": "a94f5d19ce9e5e7962f0f72cc635a51939d9f401694a30cd1266276e898aa905"
     },
     {
       "bytes": 6027,
@@ -1557,6 +1614,12 @@
       "module": "RelativeConicArcs.Gates.AMELUTransportDivisor",
       "path": "RelativeConicArcs/Gates/AMELUTransportDivisor.lean",
       "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
+    },
+    {
+      "bytes": 964,
+      "module": "RelativeConicArcs.Gates.AMELUTwoUniformRigidity",
+      "path": "RelativeConicArcs/Gates/AMELUTwoUniformRigidity.lean",
+      "sha256": "6ecd6472b9c6cef6e4cc21c99d74be3cef054fdadf381d397a63778b9aea2405"
     },
     {
       "bytes": 4173,

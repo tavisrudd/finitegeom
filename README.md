@@ -26,6 +26,10 @@ record each gate, its terminal declarations, and expected axiom sets;
   diagonal-axis theorem, the transition atlases and intertwining criterion, the
   local-unitary to local-Clifford rigidity terminal, and the equal-phase MDS--CSS
   specialization.  Every terminal in it is a kernel proof.
+- `trust/manifests/ame_lu_two_uniform.json` records the second-moment
+  identity for two-uniform states and its consequences for local generators.
+  The quantitative decomposition assumes explicit estimates. Its two-state
+  version also assumes an exact base intertwiner.
 - `trust/manifests/mds_css_transversal_groups.json` records the diagonal
   isoduality boundary: the multiplier line and nullity test, the exact
   fixed-party transversal logical group it selects, the admitted-pencil
