@@ -180,7 +180,7 @@
     "Mathlib.Topology.Irreducible",
     "Mathlib.Topology.Separation.Connected"
   ],
-  "module_count": 443,
+  "module_count": 448,
   "roots": [
     "CapGame.Affine",
     "ProjectiveCap.Binary",
@@ -199,6 +199,7 @@
     "RelativeConicArcs.Gates.ClebschOrientationMechanisms",
     "RelativeConicArcs.Gates.ClebschPassages",
     "RelativeConicArcs.Gates.ClebschRigidityTrust",
+    "RelativeConicArcs.Gates.FourShadowRecognition",
     "RelativeConicArcs.Gates.GoldenQuantumStatistics",
     "RelativeConicArcs.Gates.MDSCSSTransversalGeometry",
     "RelativeConicArcs.Gates.PRSBeyondRedundancyFour",
@@ -1518,6 +1519,24 @@
       "sha256": "f17562813c992c291f02e28231aab66c654e89826292fd55071818f0edcf2089"
     },
     {
+      "bytes": 4031,
+      "module": "RelativeConicArcs.ClebschWeightedJacobian",
+      "path": "RelativeConicArcs/ClebschWeightedJacobian.lean",
+      "sha256": "d41902350a66c03bc38886a06f957c4bfd9367fe0e918b46c8864a525e4138fc"
+    },
+    {
+      "bytes": 17674,
+      "module": "RelativeConicArcs.ClebschWeightedJacobianActual",
+      "path": "RelativeConicArcs/ClebschWeightedJacobianActual.lean",
+      "sha256": "286539d6072d87ae3b2d841892c9a84987081f43cc6c8c3a85a9a8fb09b5f725"
+    },
+    {
+      "bytes": 4907,
+      "module": "RelativeConicArcs.ClebschWeightedJacobianFull",
+      "path": "RelativeConicArcs/ClebschWeightedJacobianFull.lean",
+      "sha256": "9b153678495a336e69c4b6367d58b6e6ef52dc881311ef579b949b5c361caaac"
+    },
+    {
       "bytes": 16601,
       "module": "RelativeConicArcs.CliquePackingCompletion",
       "path": "RelativeConicArcs/CliquePackingCompletion.lean",
@@ -1674,6 +1693,12 @@
       "sha256": "875aa9f878c70760d43235278dca88bd19fb3c90412c6c647812e46d5ffa5901"
     },
     {
+      "bytes": 78548,
+      "module": "RelativeConicArcs.FourShadowRecognition",
+      "path": "RelativeConicArcs/FourShadowRecognition.lean",
+      "sha256": "5c257c5e8bc7ecdeebb8ca693e20696b280b0a2ebe24983d347039b66a75a601"
+    },
+    {
       "bytes": 8598,
       "module": "RelativeConicArcs.FrameCoordinates",
       "path": "RelativeConicArcs/FrameCoordinates.lean",
@@ -1822,6 +1847,12 @@
       "module": "RelativeConicArcs.Gates.ClebschRigidityTrust",
       "path": "RelativeConicArcs/Gates/ClebschRigidityTrust.lean",
       "sha256": "6e52066855d72d4cf7ce14af1e30496f48630e10765622ad34326764cf2794eb"
+    },
+    {
+      "bytes": 6512,
+      "module": "RelativeConicArcs.Gates.FourShadowRecognition",
+      "path": "RelativeConicArcs/Gates/FourShadowRecognition.lean",
+      "sha256": "3630a72fa99325cbc698fc2abc7c7ded64b83c1fb038d93fd293feb31463468a"
     },
     {
       "bytes": 1547,

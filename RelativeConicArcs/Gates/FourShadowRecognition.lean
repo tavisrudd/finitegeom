@@ -1,0 +1,82 @@
+import RelativeConicArcs.FourShadowRecognition
+import RelativeConicArcs.ClebschWeightedJacobianActual
+
+/-!
+# Gate: triangle and commutator-Pfaffian recognition
+
+This import-only gate exposes the order-six weighted converse, the structural
+pentagon classification for normalized sign matrices, and the oriented
+six-test recognition packet.  The weighted converse and the implication from
+five balances to the conference square are symbolic kernel proofs.
+
+The orientation classifier is symbolic as well.  The five root-pair balances
+are five linear equations in the ten edge signs; a proved sign lemma settles
+the four edges at the first non-root vertex, and the remaining six Boolean edge
+parameters are then enumerated against the four remaining equations, leaving
+the twelve labelled pentagons.  Each of them gives one polynomial identity
+between the two cubics and one integer coefficient comparison, both proved by
+kernel normalization.  The scalar-sign conclusions are then transported off the
+root gauge: switching by the root row carries an arbitrary symmetric
+zero-diagonal matrix with entries `±1` into the normalized family, and the same
+twelve pentagons carry one relabelling and one diagonal switching onto the
+displayed conference matrix, so the recognition statement and the uniqueness of
+the conference switching class hold for every such matrix.  The proportionality
+scalar of a sign matrix is unique, because the triangle cubic at the indicator
+vector of a triple is that triple's sign, and it is `4` or `-4`, the product of
+the switching signs deciding which.  The local weighted-rigidity calculation is
+also kernel checked: the full twenty-by-fifteen rational Jacobian has the
+one-dimensional scaling kernel, and this is identified with the directional
+derivative of each of the two actual weighted cubic-equality systems.  No
+compiled evaluation, external certificate, or generated source is used by the
+declarations printed here.
+-/
+
+#print axioms RelativeConicArcs.GoldenCommutatorPfaffian.pfaffianSix_bracketMatrix_eq_matchingEvaluation
+#print axioms RelativeConicArcs.GoldenCommutatorPfaffian.matchingEvaluation_translate
+#print axioms RelativeConicArcs.ClebschGoldenConference.pairTriangleSum_eq_mul_mulApply
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_smul_iff
+#print axioms RelativeConicArcs.FourShadowRecognition.triangleCubic_translate_of_proportional
+#print axioms RelativeConicArcs.FourShadowRecognition.triangleMixedDifference_eq_pairTriangleSum
+#print axioms RelativeConicArcs.FourShadowRecognition.pairTriangleSum_eq_zero_of_triangleCubic_translate
+#print axioms RelativeConicArcs.FourShadowRecognition.pairTriangleSum_eq_zero_of_cubicsProportional
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_scalar_mul_self_of_offDiagonal_zero
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_mul_self_eq_scalar_of_cubicsProportional
+#print axioms RelativeConicArcs.FourShadowRecognition.pentagonGauge_of_firstRowBalanced
+#print axioms RelativeConicArcs.FourShadowRecognition.normalizedSignMatrix_sq_of_firstRowBalanced
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_four_of_sixTests
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_neg_four_of_sixTests
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_nonzero_cubicsProportional_iff_conferenceSquare
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_nonzero_cubicsProportional_smul_iff_conferenceSquare
+#print axioms RelativeConicArcs.FourShadowRecognition.five_sign_balances_force_inner_products
+#print axioms RelativeConicArcs.FourShadowRecognition.pentagon_bit_classification
+#print axioms RelativeConicArcs.FourShadowRecognition.pentagon_bits_balanced
+#print axioms RelativeConicArcs.FourShadowRecognition.matchingEvaluation_switchMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.switchSignProduct_mul_self
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_switchMatrix_iff
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_neg_switchMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_nonzero_cubicsProportional_switchMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.triangleCubic_lastTripleBump
+#print axioms RelativeConicArcs.FourShadowRecognition.triangleSign_ne_zero_of_isSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_unique_of_isSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.isSignMatrix_normalizedSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.cubicsProportional_eq_four_or_neg_four_of_isSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.switchMatrix_switchMatrix_self
+#print axioms RelativeConicArcs.FourShadowRecognition.switchMatrix_mul_switchMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.switchMatrix_mul_self_eq_iff
+#print axioms RelativeConicArcs.FourShadowRecognition.switchMatrix_smul_one
+#print axioms RelativeConicArcs.FourShadowRecognition.isSignMatrix_switchMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.offDiagonal_mul_self_of_isSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.rootSwitchSign_root_row
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_bits_eq_of_rootNormalized
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_bits_switchMatrix_rootSwitchSign
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_nonzero_cubicsProportional_iff_conferenceSquare_of_isSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_nonzero_cubicsProportional_smul_iff_conferenceSquare_of_isSignMatrix
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_relabel_switchMatrix_eq_conferenceMatrix_of_firstRowBalanced
+#print axioms RelativeConicArcs.FourShadowRecognition.exists_switchMatrix_submatrix_eq_conferenceMatrix
+#print axioms RelativeConicArcs.ClebschWeightedJacobian.reducedJacobian_ker
+#print axioms RelativeConicArcs.ClebschWeightedJacobian.kernel_eq_scaling_of_fixed_detection
+#print axioms RelativeConicArcs.ClebschWeightedJacobianFull.jacobian_ker
+#print axioms RelativeConicArcs.ClebschWeightedJacobianActual.actualDirectionalDerivative_eq
+#print axioms RelativeConicArcs.ClebschWeightedJacobianActual.actualJacobian_ker
+#print axioms RelativeConicArcs.ClebschWeightedJacobianActual.negativeDirectionalDerivative_eq
+#print axioms RelativeConicArcs.ClebschWeightedJacobianActual.actualNegativeJacobian_ker

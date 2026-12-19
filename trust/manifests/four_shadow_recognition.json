@@ -1,0 +1,89 @@
+{
+  "external_imports": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Matrix.Basic",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "module_count": 11,
+  "roots": [
+    "RelativeConicArcs.Gates.FourShadowRecognition"
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "bytes": 17856,
+      "module": "RelativeConicArcs.ClebschGoldenConference",
+      "path": "RelativeConicArcs/ClebschGoldenConference.lean",
+      "sha256": "aa207dac0e6dd2f38e642488d5ce05a9790e2ee200a23cf6c015bab5f0e31e30"
+    },
+    {
+      "bytes": 1872,
+      "module": "RelativeConicArcs.ClebschOperatorShadows",
+      "path": "RelativeConicArcs/ClebschOperatorShadows.lean",
+      "sha256": "5dcf33b398d8f069fd039bd2d17956e1ed81c5819e5753d00a6faba44a5bddf7"
+    },
+    {
+      "bytes": 4738,
+      "module": "RelativeConicArcs.ClebschTwoGraph",
+      "path": "RelativeConicArcs/ClebschTwoGraph.lean",
+      "sha256": "f17562813c992c291f02e28231aab66c654e89826292fd55071818f0edcf2089"
+    },
+    {
+      "bytes": 4031,
+      "module": "RelativeConicArcs.ClebschWeightedJacobian",
+      "path": "RelativeConicArcs/ClebschWeightedJacobian.lean",
+      "sha256": "d41902350a66c03bc38886a06f957c4bfd9367fe0e918b46c8864a525e4138fc"
+    },
+    {
+      "bytes": 17674,
+      "module": "RelativeConicArcs.ClebschWeightedJacobianActual",
+      "path": "RelativeConicArcs/ClebschWeightedJacobianActual.lean",
+      "sha256": "286539d6072d87ae3b2d841892c9a84987081f43cc6c8c3a85a9a8fb09b5f725"
+    },
+    {
+      "bytes": 4907,
+      "module": "RelativeConicArcs.ClebschWeightedJacobianFull",
+      "path": "RelativeConicArcs/ClebschWeightedJacobianFull.lean",
+      "sha256": "9b153678495a336e69c4b6367d58b6e6ef52dc881311ef579b949b5c361caaac"
+    },
+    {
+      "bytes": 78548,
+      "module": "RelativeConicArcs.FourShadowRecognition",
+      "path": "RelativeConicArcs/FourShadowRecognition.lean",
+      "sha256": "5c257c5e8bc7ecdeebb8ca693e20696b280b0a2ebe24983d347039b66a75a601"
+    },
+    {
+      "bytes": 6512,
+      "module": "RelativeConicArcs.Gates.FourShadowRecognition",
+      "path": "RelativeConicArcs/Gates/FourShadowRecognition.lean",
+      "sha256": "3630a72fa99325cbc698fc2abc7c7ded64b83c1fb038d93fd293feb31463468a"
+    },
+    {
+      "bytes": 5030,
+      "module": "RelativeConicArcs.GoldenCommutatorPfaffian",
+      "path": "RelativeConicArcs/GoldenCommutatorPfaffian.lean",
+      "sha256": "10f078732363c54acdd74c69b8e6ec585da48105f3e1f687bbf78e95a3322551"
+    },
+    {
+      "bytes": 3566,
+      "module": "RelativeConicArcs.GoldenMatchingCubics",
+      "path": "RelativeConicArcs/GoldenMatchingCubics.lean",
+      "sha256": "e16a8e173049bc21afd615ecf23b3da176ce5cd1bd3b217c1872c1ec67b291a5"
+    },
+    {
+      "bytes": 4119,
+      "module": "RelativeConicArcs.WeightedMatchingEvaluation",
+      "path": "RelativeConicArcs/WeightedMatchingEvaluation.lean",
+      "sha256": "06ef04d1a05622f94a0e46a87f4d66e2ac5a6f355a1bad9daedcb8e4a5355e66"
+    }
+  ]
+}
