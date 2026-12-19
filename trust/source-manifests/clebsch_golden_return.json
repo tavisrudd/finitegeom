@@ -1,0 +1,210 @@
+{
+  "external_imports": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Powerset",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.CharZero.Defs",
+    "Mathlib.Analysis.Matrix.Spectrum",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Matrix.Basic",
+    "Mathlib.Data.Matrix.Block",
+    "Mathlib.Data.Matrix.ColumnRowPartitioned",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Module",
+    "Mathlib.Tactic.NoncommRing",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.NatFactorial",
+    "Mathlib.Tactic.Ring"
+  ],
+  "module_count": 29,
+  "roots": [
+    "RelativeConicArcs.Gates.ClebschGoldenReturn"
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "bytes": 20771,
+      "module": "RelativeConicArcs.BalancedExchangeEigenvalues",
+      "path": "RelativeConicArcs/BalancedExchangeEigenvalues.lean",
+      "sha256": "e706956f6fe119f5183cf8f301ba81bcfebc8cebe9448756f60eb6ce12eb50fb"
+    },
+    {
+      "bytes": 20106,
+      "module": "RelativeConicArcs.BalancedExchangeHalfCut",
+      "path": "RelativeConicArcs/BalancedExchangeHalfCut.lean",
+      "sha256": "ebf26a108827caaa57889f8fc3517482f6eee2c774fa00cf8043100510152d88"
+    },
+    {
+      "bytes": 10350,
+      "module": "RelativeConicArcs.BalancedExchangeRigidity",
+      "path": "RelativeConicArcs/BalancedExchangeRigidity.lean",
+      "sha256": "abb5e89dec25346811e6b4d7e19b3a4a41ae9121e51e0db198eb717f0a62ea8c"
+    },
+    {
+      "bytes": 61885,
+      "module": "RelativeConicArcs.BalancedExchangeSpectrum",
+      "path": "RelativeConicArcs/BalancedExchangeSpectrum.lean",
+      "sha256": "e2145a2c039a39fbd5b3ab4f389ff842598b0b32b2e8aed6ae59a68f76145104"
+    },
+    {
+      "bytes": 17856,
+      "module": "RelativeConicArcs.ClebschGoldenConference",
+      "path": "RelativeConicArcs/ClebschGoldenConference.lean",
+      "sha256": "aa207dac0e6dd2f38e642488d5ce05a9790e2ee200a23cf6c015bab5f0e31e30"
+    },
+    {
+      "bytes": 3396,
+      "module": "RelativeConicArcs.ClebschGoldenDescent",
+      "path": "RelativeConicArcs/ClebschGoldenDescent.lean",
+      "sha256": "f8582958e6c06d9b9d47e6f7fba2d77a3182ec06659d67bd171e76f78e5260ff"
+    },
+    {
+      "bytes": 11641,
+      "module": "RelativeConicArcs.ClebschMiddleExterior",
+      "path": "RelativeConicArcs/ClebschMiddleExterior.lean",
+      "sha256": "7d731595069d962814fc1552f8a4a7c0eb5759294776081ecf446a2ddace54a7"
+    },
+    {
+      "bytes": 1881,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorDiagonal",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorDiagonal.lean",
+      "sha256": "f3ae3e0a5d5571d7672cfdede38a68112e0b35a86b7af5734d3ac82c41db33f1"
+    },
+    {
+      "bytes": 2880,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorSquare",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorSquare.lean",
+      "sha256": "4c56ddc694d69f62b5fdf4a996ca1b8cf3ee5c7351bf8678e71fe4646c163588"
+    },
+    {
+      "bytes": 1673,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorSquareRows012To023",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorSquareRows012To023.lean",
+      "sha256": "969ea1fbb7610e41de5269da40d468b51960573c68b761a5b4e6b3628a727c07"
+    },
+    {
+      "bytes": 1673,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorSquareRows024To045",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorSquareRows024To045.lean",
+      "sha256": "71216c9ef4ba1ead6c97060fdd3ef4e272e5535cdcd32fffc70c68b883f4b0d6"
+    },
+    {
+      "bytes": 1683,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorSquareRows123To135",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorSquareRows123To135.lean",
+      "sha256": "09d92024c223c8aef5a2d92045168e1e38518cc41ece0f86d285105e61411f28"
+    },
+    {
+      "bytes": 1683,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorSquareRows145To345",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorSquareRows145To345.lean",
+      "sha256": "64034171f29a5a6edf69c86be0261da2cd8d47d389c7115941b636632fb7beda"
+    },
+    {
+      "bytes": 1433,
+      "module": "RelativeConicArcs.ClebschMiddleExteriorSupport",
+      "path": "RelativeConicArcs/ClebschMiddleExteriorSupport.lean",
+      "sha256": "8cd70df6efd666d6c537f5183f85a1c460ff25e9964d2042247bf7b90e864d39"
+    },
+    {
+      "bytes": 1872,
+      "module": "RelativeConicArcs.ClebschOperatorShadows",
+      "path": "RelativeConicArcs/ClebschOperatorShadows.lean",
+      "sha256": "5dcf33b398d8f069fd039bd2d17956e1ed81c5819e5753d00a6faba44a5bddf7"
+    },
+    {
+      "bytes": 13793,
+      "module": "RelativeConicArcs.ClebschOuterJoubertFrame",
+      "path": "RelativeConicArcs/ClebschOuterJoubertFrame.lean",
+      "sha256": "028c5ea6ad0c89dd0f8a4485f691c5f3df11c11406ab0dbc075c5c0312ff102b"
+    },
+    {
+      "bytes": 16946,
+      "module": "RelativeConicArcs.ClebschOuterMatchingFrame",
+      "path": "RelativeConicArcs/ClebschOuterMatchingFrame.lean",
+      "sha256": "8f8ab30a6f9b243705e45cfa2a03bb6d80fec2486690dc67bb4922b30c8f8b0f"
+    },
+    {
+      "bytes": 3388,
+      "module": "RelativeConicArcs.ClebschOuterSegreRelations",
+      "path": "RelativeConicArcs/ClebschOuterSegreRelations.lean",
+      "sha256": "d9d183bc0068da893cbc829f9eec755efb34bd02f72f8b7e0fb071eabc608840"
+    },
+    {
+      "bytes": 4738,
+      "module": "RelativeConicArcs.ClebschTwoGraph",
+      "path": "RelativeConicArcs/ClebschTwoGraph.lean",
+      "sha256": "f17562813c992c291f02e28231aab66c654e89826292fd55071818f0edcf2089"
+    },
+    {
+      "bytes": 28470,
+      "module": "RelativeConicArcs.ConferenceCutBlocks",
+      "path": "RelativeConicArcs/ConferenceCutBlocks.lean",
+      "sha256": "110983279868018fa0ecfa6c691372585de1b5b762271014bfba73f412219176"
+    },
+    {
+      "bytes": 1716,
+      "module": "RelativeConicArcs.ConferenceCutSpectrum",
+      "path": "RelativeConicArcs/ConferenceCutSpectrum.lean",
+      "sha256": "681314297d88c806e640f6f8796f4d1d1a34b47178159d5cdabc53d52f68ac97"
+    },
+    {
+      "bytes": 12918,
+      "module": "RelativeConicArcs.CrossGoldenDeterminant",
+      "path": "RelativeConicArcs/CrossGoldenDeterminant.lean",
+      "sha256": "4e7bef3228f45d4561db0291ec66a3dd33be5288dd941223b2afbd3e73b370fc"
+    },
+    {
+      "bytes": 24623,
+      "module": "RelativeConicArcs.Gates.ClebschGoldenReturn",
+      "path": "RelativeConicArcs/Gates/ClebschGoldenReturn.lean",
+      "sha256": "9e05b80be0190d8749ef527c0848721f965187a18e19f741fac19f82d12e81d6"
+    },
+    {
+      "bytes": 5731,
+      "module": "RelativeConicArcs.GoldenCommutatorDeterminant",
+      "path": "RelativeConicArcs/GoldenCommutatorDeterminant.lean",
+      "sha256": "e06a8bb0d4d024aa3b57e5e7166f983d4d887e57473d16922e2f989ba0f78e61"
+    },
+    {
+      "bytes": 5030,
+      "module": "RelativeConicArcs.GoldenCommutatorPfaffian",
+      "path": "RelativeConicArcs/GoldenCommutatorPfaffian.lean",
+      "sha256": "10f078732363c54acdd74c69b8e6ec585da48105f3e1f687bbf78e95a3322551"
+    },
+    {
+      "bytes": 3566,
+      "module": "RelativeConicArcs.GoldenMatchingCubics",
+      "path": "RelativeConicArcs/GoldenMatchingCubics.lean",
+      "sha256": "e16a8e173049bc21afd615ecf23b3da176ce5cd1bd3b217c1872c1ec67b291a5"
+    },
+    {
+      "bytes": 14927,
+      "module": "RelativeConicArcs.SegreIgusaPolar",
+      "path": "RelativeConicArcs/SegreIgusaPolar.lean",
+      "sha256": "49dc03581994aa2472673d38f9045e8b09014b0b3f5514a21184ea24f13a964e"
+    },
+    {
+      "bytes": 13357,
+      "module": "RelativeConicArcs.SubsetInclusionSums",
+      "path": "RelativeConicArcs/SubsetInclusionSums.lean",
+      "sha256": "f32f3d349c5e54a4aa2f9e0b241a7d6db96cda49e470d17920694ba900f61ce8"
+    },
+    {
+      "bytes": 4119,
+      "module": "RelativeConicArcs.WeightedMatchingEvaluation",
+      "path": "RelativeConicArcs/WeightedMatchingEvaluation.lean",
+      "sha256": "06ef04d1a05622f94a0e46a87f4d66e2ac5a6f355a1bad9daedcb8e4a5355e66"
+    }
+  ]
+}

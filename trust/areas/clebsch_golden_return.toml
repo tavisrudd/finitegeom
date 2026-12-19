@@ -1,0 +1,783 @@
+# Trust boundary for golden conference operators and balanced exchange: formal boundary.
+
+schema_version = 1
+area = "clebsch_golden_return"
+manifest = "trust/CLEBSCH_GOLDEN_RETURN.md"
+
+owns = [
+  "RelativeConicArcs.BalancedExchangeEigenvalues",
+  "RelativeConicArcs.BalancedExchangeHalfCut",
+  "RelativeConicArcs.BalancedExchangeRigidity",
+  "RelativeConicArcs.BalancedExchangeSpectrum",
+  "RelativeConicArcs.ClebschGoldenConference",
+  "RelativeConicArcs.ClebschGoldenDescent",
+  "RelativeConicArcs.ClebschMiddleExterior",
+  "RelativeConicArcs.ClebschMiddleExteriorDiagonal",
+  "RelativeConicArcs.ClebschMiddleExteriorSquare",
+  "RelativeConicArcs.ClebschMiddleExteriorSquareRows012To023",
+  "RelativeConicArcs.ClebschMiddleExteriorSquareRows024To045",
+  "RelativeConicArcs.ClebschMiddleExteriorSquareRows123To135",
+  "RelativeConicArcs.ClebschMiddleExteriorSquareRows145To345",
+  "RelativeConicArcs.ClebschMiddleExteriorSupport",
+  "RelativeConicArcs.ClebschOperatorShadows",
+  "RelativeConicArcs.ClebschOuterJoubertFrame",
+  "RelativeConicArcs.ClebschOuterMatchingFrame",
+  "RelativeConicArcs.ClebschOuterSegreRelations",
+  "RelativeConicArcs.ClebschTwoGraph",
+  "RelativeConicArcs.ConferenceCutBlocks",
+  "RelativeConicArcs.ConferenceCutSpectrum",
+  "RelativeConicArcs.CrossGoldenDeterminant",
+  "RelativeConicArcs.Gates.ClebschGoldenReturn",
+  "RelativeConicArcs.GoldenCommutatorDeterminant",
+  "RelativeConicArcs.GoldenCommutatorPfaffian",
+  "RelativeConicArcs.GoldenMatchingCubics",
+  "RelativeConicArcs.SegreIgusaPolar",
+  "RelativeConicArcs.SubsetInclusionSums",
+  "RelativeConicArcs.WeightedMatchingEvaluation",
+]
+
+permitted_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[gate]]
+module = "RelativeConicArcs.Gates.ClebschGoldenReturn"
+terminals = [
+  "RelativeConicArcs.BalancedExchangeEigenvalues.charpoly_one_sub_smul_mul_self_eq_prod",
+  "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometries_cut",
+  "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_antifixedProjection",
+  "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_charpoly_exchangeCompression_cut",
+  "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_charpoly_exchangeCompression_cut_card_three",
+  "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_fixedProjection",
+  "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_trace_pow_two_exchangeCompression_cut",
+  "RelativeConicArcs.BalancedExchangeHalfCut.alignedFourSetCount_principalBlock",
+  "RelativeConicArcs.BalancedExchangeHalfCut.closedFourWalkSum_map",
+  "RelativeConicArcs.BalancedExchangeHalfCut.cutMatrix_eq_submatrix",
+  "RelativeConicArcs.BalancedExchangeHalfCut.cutMatrix_mul_self",
+  "RelativeConicArcs.BalancedExchangeHalfCut.exists_isometry_charpoly_exchangeCompression_half",
+  "RelativeConicArcs.BalancedExchangeHalfCut.exists_isometry_charpoly_exchangeCompression_half_card_three",
+  "RelativeConicArcs.BalancedExchangeHalfCut.exists_isometry_trace_pow_two_exchangeCompression_half",
+  "RelativeConicArcs.BalancedExchangeHalfCut.not_forall_trace_pow_two_exchangeCompression_half_eq",
+  "RelativeConicArcs.BalancedExchangeHalfCut.trace_pow_four_principalBlock",
+  "RelativeConicArcs.BalancedExchangeRigidity.not_forall_sum_closedFourWalkWeight_eq",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_compression_eq",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_compression_mul",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_exchangeCompression_cut",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_exchangeCompression_cut_card_three",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_one_sub_smul_mul_self_of_card_one",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_one_sub_smul_mul_self_of_card_three",
+  "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_one_sub_smul_mul_self_of_card_two",
+  "RelativeConicArcs.BalancedExchangeSpectrum.exchangeCompression_eq",
+  "RelativeConicArcs.BalancedExchangeSpectrum.exchangeOperator_cut",
+  "RelativeConicArcs.BalancedExchangeSpectrum.ne_smul_one_of_card_four",
+  "RelativeConicArcs.BalancedExchangeSpectrum.not_forall_alignedFourSetCount_eq",
+  "RelativeConicArcs.BalancedExchangeSpectrum.sum_closedFourWalkSum_eq_alignedFourSetCount",
+  "RelativeConicArcs.BalancedExchangeSpectrum.trace_exchangeCompression_cut",
+  "RelativeConicArcs.BalancedExchangeSpectrum.trace_exchangeCompression_pow",
+  "RelativeConicArcs.BalancedExchangeSpectrum.trace_exchangeCompression_pow_cut",
+  "RelativeConicArcs.BalancedExchangeSpectrum.trace_pow_two_exchangeCompression_cut",
+  "RelativeConicArcs.ClebschGoldenConference.conferenceMatrixOver_sq",
+  "RelativeConicArcs.ClebschGoldenConference.conferenceMatrix_sq",
+  "RelativeConicArcs.ClebschGoldenConference.conferenceMatrix_transpose",
+  "RelativeConicArcs.ClebschGoldenConference.conference_triangleCubic_translate",
+  "RelativeConicArcs.ClebschGoldenConference.conference_triangleSigns",
+  "RelativeConicArcs.ClebschGoldenConference.pairTriangleSum_eq_zero",
+  "RelativeConicArcs.ClebschGoldenConference.triangleSign_four_point",
+  "RelativeConicArcs.ClebschGoldenConference.triangleSign_switch",
+  "RelativeConicArcs.ClebschGoldenDescent.conference_mul_degreeTenComparison",
+  "RelativeConicArcs.ClebschGoldenDescent.degreeTenComparison_det",
+  "RelativeConicArcs.ClebschGoldenDescent.goldenCompanion_mul_descendedCoefficient",
+  "RelativeConicArcs.ClebschGoldenDescent.goldenCompanion_sq",
+  "RelativeConicArcs.ClebschGoldenDescent.normalizedReturnScalar",
+  "RelativeConicArcs.ClebschMiddleExterior.commonIntersectionOneNeighbors_eq",
+  "RelativeConicArcs.ClebschMiddleExterior.commonIntersectionOneNeighbors_eq_zero_iff",
+  "RelativeConicArcs.ClebschMiddleExterior.complementIndex_involutive",
+  "RelativeConicArcs.ClebschMiddleExterior.concatenation_bijective",
+  "RelativeConicArcs.ClebschMiddleExterior.eq_complementIndex_iff",
+  "RelativeConicArcs.ClebschMiddleExterior.hodgeMatrix_complement_entry",
+  "RelativeConicArcs.ClebschMiddleExterior.hodgeMatrix_sq",
+  "RelativeConicArcs.ClebschMiddleExterior.hodgeSign_eq_neg_one_pow_inversions",
+  "RelativeConicArcs.ClebschMiddleExterior.hodgeSign_mul_complement",
+  "RelativeConicArcs.ClebschMiddleExterior.middleExterior_diagonal",
+  "RelativeConicArcs.ClebschMiddleExterior.middleExterior_eq_hodge_mul",
+  "RelativeConicArcs.ClebschMiddleExterior.middleExterior_mod_two_eq_one_iff",
+  "RelativeConicArcs.ClebschMiddleExterior.middleExterior_sq",
+  "RelativeConicArcs.ClebschMiddleExterior.tripleSet_complementIndex",
+  "RelativeConicArcs.ClebschOperatorShadows.matchingEvaluation_conferenceMatrix_eq_triangleCubic",
+  "RelativeConicArcs.ClebschOperatorShadows.pfaffianSix_conferenceBracket_eq_four_triangleCubic",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_eq_smul_triangleSign",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_eq_triangleSign_outerConference",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_four_point",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_injective",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_sq",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_apply_self",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_apply_sq",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_sq",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_transpose",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.outerCubic_eq_colouringCubic",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.tripleLabel_injective",
+  "RelativeConicArcs.ClebschOuterJoubertFrame.tripleLabel_strictMono",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.complementLabel_disjoint",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.existsUnique_of_isOneFactorization",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.existsUnique_outerColouring_of_isOneFactorization",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.exists_eq_matchingThrough",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.exists_perm_eq_oneFactorization",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.isOneFactorization_oneFactorization",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.matchingColouring_comp",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.matchingColouring_oneFactorization",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.oneFactorization_injective",
+  "RelativeConicArcs.ClebschOuterMatchingFrame.outerCubic_eq_matchingColouringCubic",
+  "RelativeConicArcs.ClebschOuterSegreRelations.sum_outerCubic",
+  "RelativeConicArcs.ClebschOuterSegreRelations.sum_outerCubic_cube",
+  "RelativeConicArcs.ClebschTwoGraph.reconstructed_triangle_nonroot",
+  "RelativeConicArcs.ClebschTwoGraph.reconstructed_triangle_root",
+  "RelativeConicArcs.ClebschTwoGraph.switch_eq_reconstructed_triangleSign",
+  "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_eq_eight_mul_fourSetWeight",
+  "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_eq_of_sum_eq",
+  "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_eq_twentyFour_or_neg_eight",
+  "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_labelled",
+  "RelativeConicArcs.ConferenceCutBlocks.fourSetWeight_eq_three_or_neg_one",
+  "RelativeConicArcs.ConferenceCutBlocks.mul_transpose_eq_of_sq_smul",
+  "RelativeConicArcs.ConferenceCutBlocks.sum_closedFourWalkWeight_eq_add_sum_powersetCard",
+  "RelativeConicArcs.ConferenceCutBlocks.trace_mul_self",
+  "RelativeConicArcs.ConferenceCutBlocks.trace_pow_four",
+  "RelativeConicArcs.ConferenceCutSpectrum.signedTriangle_sq",
+  "RelativeConicArcs.CrossGoldenDeterminant.bracketMatrix_eq_smul_sub_transpose",
+  "RelativeConicArcs.CrossGoldenDeterminant.crossGoldenBlock_sub_transpose_eq",
+  "RelativeConicArcs.CrossGoldenDeterminant.goldenProjector_add_neg",
+  "RelativeConicArcs.CrossGoldenDeterminant.goldenProjector_mul_self",
+  "RelativeConicArcs.CrossGoldenDeterminant.goldenProjector_transpose",
+  "RelativeConicArcs.CrossGoldenDeterminant.pfaffianSix_smul",
+  "RelativeConicArcs.CrossGoldenDeterminant.triangleCubic_eq_ten_mul_pfaffian",
+  "RelativeConicArcs.CrossGoldenDeterminant.triangleCubic_sq_eq_five_hundred_mul_det",
+  "RelativeConicArcs.CrossGoldenDeterminant.triangleCubic_sq_eq_pfaffian_sq",
+  "RelativeConicArcs.GoldenCommutatorDeterminant.det_conferenceBracket_eq_sixteen_triangleCubic_sq",
+  "RelativeConicArcs.GoldenCommutatorDeterminant.det_eq_pfaffianSix_sq",
+  "RelativeConicArcs.SegreIgusaPolar.det_bracket_outerReindex",
+  "RelativeConicArcs.SegreIgusaPolar.igusa_relation_of_segre",
+  "RelativeConicArcs.SegreIgusaPolar.igusa_relation_outerCubic",
+  "RelativeConicArcs.SegreIgusaPolar.outerCubic_diagonal_section",
+  "RelativeConicArcs.SegreIgusaPolar.powerSum_eight_of_segre",
+  "RelativeConicArcs.SegreIgusaPolar.sixteen_mul_centeredSquare_outerCubic",
+  "RelativeConicArcs.SegreIgusaPolar.sum_centeredSquare",
+  "RelativeConicArcs.SegreIgusaPolar.sum_erase_eq_zero_of_apply_eq_zero",
+  "RelativeConicArcs.SegreIgusaPolar.sum_pow_three_erase_eq_zero_of_apply_eq_zero",
+  "RelativeConicArcs.SubsetInclusionSums.eq_of_sum_powersetCard_eq",
+  "RelativeConicArcs.SubsetInclusionSums.eq_of_swap_invariant",
+  "RelativeConicArcs.SubsetInclusionSums.eq_zero_of_sum_powersetCard_eq_zero",
+  "RelativeConicArcs.SubsetInclusionSums.sum_powersetCard_insert",
+]
+coverage_rule = "closure"
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.charpoly_one_sub_smul_mul_self_eq_prod"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometries_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_antifixedProjection"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_charpoly_exchangeCompression_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_charpoly_exchangeCompression_cut_card_three"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_fixedProjection"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeEigenvalues.exists_isometry_trace_pow_two_exchangeCompression_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.alignedFourSetCount_principalBlock"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.closedFourWalkSum_map"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.cutMatrix_eq_submatrix"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.cutMatrix_mul_self"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.exists_isometry_charpoly_exchangeCompression_half"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.exists_isometry_charpoly_exchangeCompression_half_card_three"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.exists_isometry_trace_pow_two_exchangeCompression_half"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.not_forall_trace_pow_two_exchangeCompression_half_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeHalfCut.trace_pow_four_principalBlock"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeRigidity.not_forall_sum_closedFourWalkWeight_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_compression_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_compression_mul"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_exchangeCompression_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_exchangeCompression_cut_card_three"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_one_sub_smul_mul_self_of_card_one"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_one_sub_smul_mul_self_of_card_three"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.charpoly_one_sub_smul_mul_self_of_card_two"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.exchangeCompression_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.exchangeOperator_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.ne_smul_one_of_card_four"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.not_forall_alignedFourSetCount_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.sum_closedFourWalkSum_eq_alignedFourSetCount"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.trace_exchangeCompression_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.trace_exchangeCompression_pow"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.trace_exchangeCompression_pow_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.BalancedExchangeSpectrum.trace_pow_two_exchangeCompression_cut"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.conferenceMatrixOver_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.conferenceMatrix_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.conferenceMatrix_transpose"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.conference_triangleCubic_translate"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.conference_triangleSigns"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.pairTriangleSum_eq_zero"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.triangleSign_four_point"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenConference.triangleSign_switch"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenDescent.conference_mul_degreeTenComparison"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenDescent.degreeTenComparison_det"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenDescent.goldenCompanion_mul_descendedCoefficient"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenDescent.goldenCompanion_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschGoldenDescent.normalizedReturnScalar"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.commonIntersectionOneNeighbors_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.commonIntersectionOneNeighbors_eq_zero_iff"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.complementIndex_involutive"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.concatenation_bijective"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.eq_complementIndex_iff"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.hodgeMatrix_complement_entry"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.hodgeMatrix_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.hodgeSign_eq_neg_one_pow_inversions"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.hodgeSign_mul_complement"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.middleExterior_diagonal"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.middleExterior_eq_hodge_mul"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.middleExterior_mod_two_eq_one_iff"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.middleExterior_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschMiddleExterior.tripleSet_complementIndex"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOperatorShadows.matchingEvaluation_conferenceMatrix_eq_triangleCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOperatorShadows.pfaffianSix_conferenceBracket_eq_four_triangleCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_eq_smul_triangleSign"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_eq_triangleSign_outerConference"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_four_point"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_injective"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerColouring_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_apply_self"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_apply_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerConference_transpose"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.outerCubic_eq_colouringCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.tripleLabel_injective"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterJoubertFrame.tripleLabel_strictMono"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.complementLabel_disjoint"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.existsUnique_of_isOneFactorization"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.existsUnique_outerColouring_of_isOneFactorization"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.exists_eq_matchingThrough"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.exists_perm_eq_oneFactorization"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.isOneFactorization_oneFactorization"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.matchingColouring_comp"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.matchingColouring_oneFactorization"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.oneFactorization_injective"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterMatchingFrame.outerCubic_eq_matchingColouringCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterSegreRelations.sum_outerCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschOuterSegreRelations.sum_outerCubic_cube"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschTwoGraph.reconstructed_triangle_nonroot"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschTwoGraph.reconstructed_triangle_root"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ClebschTwoGraph.switch_eq_reconstructed_triangleSign"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_eq_eight_mul_fourSetWeight"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_eq_of_sum_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_eq_twentyFour_or_neg_eight"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.closedFourWalkSum_labelled"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.fourSetWeight_eq_three_or_neg_one"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.mul_transpose_eq_of_sq_smul"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.sum_closedFourWalkWeight_eq_add_sum_powersetCard"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.trace_mul_self"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutBlocks.trace_pow_four"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.ConferenceCutSpectrum.signedTriangle_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.bracketMatrix_eq_smul_sub_transpose"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.crossGoldenBlock_sub_transpose_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.goldenProjector_add_neg"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.goldenProjector_mul_self"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.goldenProjector_transpose"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.pfaffianSix_smul"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.triangleCubic_eq_ten_mul_pfaffian"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.triangleCubic_sq_eq_five_hundred_mul_det"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.CrossGoldenDeterminant.triangleCubic_sq_eq_pfaffian_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.GoldenCommutatorDeterminant.det_conferenceBracket_eq_sixteen_triangleCubic_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.GoldenCommutatorDeterminant.det_eq_pfaffianSix_sq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.det_bracket_outerReindex"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.igusa_relation_of_segre"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.igusa_relation_outerCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.outerCubic_diagonal_section"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.powerSum_eight_of_segre"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.sixteen_mul_centeredSquare_outerCubic"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.sum_centeredSquare"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.sum_erase_eq_zero_of_apply_eq_zero"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SegreIgusaPolar.sum_pow_three_erase_eq_zero_of_apply_eq_zero"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SubsetInclusionSums.eq_of_sum_powersetCard_eq"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SubsetInclusionSums.eq_of_swap_invariant"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SubsetInclusionSums.eq_zero_of_sum_powersetCard_eq_zero"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.SubsetInclusionSums.sum_powersetCard_insert"
+gates = ["RelativeConicArcs.Gates.ClebschGoldenReturn"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
