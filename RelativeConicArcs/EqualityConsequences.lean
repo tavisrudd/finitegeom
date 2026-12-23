@@ -6,8 +6,10 @@ import RelativeConicArcs.Nucleus
 # Arithmetic and parity consequences of zero defect
 
 This module records consequences of the prescribed-hole defect identity that require no finite
-enumeration.  It proves the discrete defect gap, the factorization governing equality for a line
-hole, the integer sieve used for odd arc size, and the tangent count forced by the exceptional
+enumeration.  It splits the defect into an integer that depends only on the arc and a contribution
+from the prescribed holes, and deduces that a nonzero scaled defect of an arc `A` is at least
+`floor (|A|/2) - 1`.  It also proves the factorization governing equality for a line hole, the
+integer sieve used for odd arc size, and the tangent count forced by the exceptional
 even-characteristic parameter pair.
 
 The oval and hyperoval converses require an abstract API for the nucleus of an arbitrary oval.
@@ -90,6 +92,178 @@ theorem scaledDefect_eq_zero_or_half_sub_two_le {A H : Finset P}
         nth_rewrite 1 [← mul_one ((A.card / 2 - 1 : ℕ) : ℤ)]
         exact Int.mul_le_mul_of_nonneg_left (by exact_mod_cast hcard) hcoeff
       omega
+
+/-- The integer `floor (k/2)` divides `choose k 2`, hence also `6 * choose k 4`, which counts
+ordered pairs of disjoint two-subsets of a `k`-set. -/
+theorem half_dvd_six_mul_choose_four (k : ℕ) : k / 2 ∣ 6 * Nat.choose k 4 := by
+  rw [← choose_two_mul_choose_sub_two]
+  apply dvd_mul_of_dvd_left
+  have htwo := two_mul_choose_two k
+  rcases Nat.even_or_odd' k with ⟨m, rfl | rfl⟩
+  · have hhalf : 2 * m / 2 = m := by omega
+    rw [hhalf]
+    refine ⟨2 * m - 1, ?_⟩
+    rw [mul_assoc] at htwo
+    exact Nat.eq_of_mul_eq_mul_left (by norm_num) htwo
+  · have hhalf : (2 * m + 1) / 2 = m := by omega
+    rw [hhalf]
+    refine ⟨2 * m + 1, ?_⟩
+    rw [Nat.add_sub_cancel] at htwo
+    exact Nat.eq_of_mul_eq_mul_left (by norm_num) (htwo.trans (by ring))
+
+/-- The intrinsic defect of a `k`-set `A` in a projective plane of order `q`, that is, its defect
+with no prescribed holes:
+`choose k 2 * (q - 1) - 6 * choose k 4 / floor (k/2) - |X|`, where `X` is the set of points outside
+`A` on at least one secant of `A`.  The quotient is exact by `half_dvd_six_mul_choose_four`, so the
+definition takes integer values without rounding. -/
+noncomputable def intrinsicDefect (A : Finset P) : ℤ :=
+  (Nat.choose A.card 2 * (PlaneOrder P L - 1) : ℕ)
+    - (6 * Nat.choose A.card 4 / (A.card / 2) : ℕ)
+    - (coveredRequired (L := L) A ∅).card
+
+omit [DecidableEq L] in
+/-- Multiplying the intrinsic defect by `floor (|A|/2)` gives the scaled defect for the empty set
+of holes. -/
+theorem half_mul_intrinsicDefect (A : Finset P) :
+    ((A.card / 2 : ℕ) : ℤ) * intrinsicDefect (L := L) A = scaledDefect (L := L) A ∅ := by
+  have hquotient : ((A.card / 2 : ℕ) : ℤ) *
+      ((6 * Nat.choose A.card 4 / (A.card / 2) : ℕ) : ℤ) = 6 * (Nat.choose A.card 4 : ℤ) := by
+    exact_mod_cast Nat.mul_div_cancel' (half_dvd_six_mul_choose_four A.card)
+  have hholes : holeIncidence (L := L) A ∅ = 0 := by simp [holeIncidence]
+  rw [intrinsicDefect, scaledDefect, hholes, mul_sub, mul_sub, hquotient]
+  simp
+
+omit [DecidableEq L] [Configuration.ProjectivePlane P L] in
+/-- Restoring a set of prescribed holes disjoint from `A` adds exactly the covered holes to the
+covered points outside `A`. -/
+theorem card_coveredRequired_empty {A H : Finset P} (hdisj : Disjoint A H) :
+    (coveredRequired (L := L) A ∅).card =
+      (coveredRequired (L := L) A H).card +
+        (H.filter fun y => 0 < pointIndex (L := L) A y).card := by
+  classical
+  have hdisjoint : Disjoint (coveredRequired (L := L) A H)
+      (H.filter fun y => 0 < pointIndex (L := L) A y) := by
+    rw [Finset.disjoint_left]
+    intro x hx hxH
+    exact (Finset.mem_sdiff.mp (Finset.mem_filter.mp hx).1).2
+      (Finset.mem_union_right A (Finset.mem_filter.mp hxH).1)
+  rw [← Finset.card_union_of_disjoint hdisjoint]
+  congr 1
+  ext x
+  have hxdisj : x ∈ A → x ∉ H := fun hxA => Finset.disjoint_left.mp hdisj hxA
+  simp only [coveredRequired, requiredLocus, Covered, Finset.mem_filter, Finset.mem_union,
+    Finset.mem_sdiff, Finset.mem_univ, Finset.notMem_empty, true_and, or_false]
+  tauto
+
+/-- The scaled defect is the scaled intrinsic defect plus a contribution `m - r(y)` from each
+prescribed hole `y` on at least one secant, where `m = floor (|A|/2)` and `r(y)` is the number of
+secants through `y`.  Dividing by `m` gives the defect as the intrinsic defect plus the sum of
+`1 - r(y)/m`. -/
+theorem scaledDefect_eq_half_mul_intrinsicDefect_add_sum {A H : Finset P}
+    (hdisj : Disjoint A H) :
+    scaledDefect (L := L) A H =
+      ((A.card / 2 : ℕ) : ℤ) * intrinsicDefect (L := L) A +
+        ∑ y ∈ H.filter (fun y => 0 < pointIndex (L := L) A y),
+          (((A.card / 2 : ℕ) : ℤ) - pointIndex (L := L) A y) := by
+  classical
+  have hsum : holeIncidence (L := L) A H =
+      ∑ y ∈ H.filter (fun y => 0 < pointIndex (L := L) A y), pointIndex (L := L) A y := by
+    rw [holeIncidence]
+    symm
+    exact Finset.sum_filter_of_ne fun y _ hy => Nat.pos_of_ne_zero hy
+  have hholes : holeIncidence (L := L) A ∅ = 0 := by simp [holeIncidence]
+  rw [half_mul_intrinsicDefect, scaledDefect, scaledDefect, hholes, hsum,
+    card_coveredRequired_empty (L := L) hdisj, Finset.sum_sub_distrib, Finset.sum_const,
+    nsmul_eq_mul]
+  push_cast
+  ring
+
+/-- The intrinsic defect of an arc with at least two points is nonnegative. -/
+theorem intrinsicDefect_nonneg {A : Finset P} (hA : Arc (L := L) A) (hcard : 2 ≤ A.card) :
+    0 ≤ intrinsicDefect (L := L) A := by
+  have hscaled := scaledDefect_nonneg (L := L) hA (Finset.disjoint_empty_right A)
+  rw [← half_mul_intrinsicDefect] at hscaled
+  have hhalf : (0 : ℤ) < ((A.card / 2 : ℕ) : ℤ) := by omega
+  exact nonneg_of_mul_nonneg_right hscaled hhalf
+
+/-- For a fixed arc, the scaled defect is nondecreasing in the set of prescribed holes. -/
+theorem scaledDefect_mono_holes {A H K : Finset P} (hA : Arc (L := L) A)
+    (hdisj : Disjoint A K) (hHK : H ⊆ K) :
+    scaledDefect (L := L) A H ≤ scaledDefect (L := L) A K := by
+  classical
+  rw [scaledDefect_eq_half_mul_intrinsicDefect_add_sum (L := L) (hdisj.mono_right hHK),
+    scaledDefect_eq_half_mul_intrinsicDefect_add_sum (L := L) hdisj]
+  apply add_le_add_right
+  apply Finset.sum_le_sum_of_subset_of_nonneg (Finset.filter_subset_filter _ hHK)
+  intro y hy _
+  have hyA : y ∉ A := fun hyA =>
+    Finset.disjoint_left.mp hdisj hyA (Finset.mem_filter.mp hy).1
+  have hle := pointIndex_le_half_card (L := L) hA hyA
+  omega
+
+/-- If the intrinsic defect of an arc is at least one, then its scaled defect is at least
+`floor (|A|/2)` for every disjoint set of prescribed holes. -/
+theorem half_le_scaledDefect_of_one_le_intrinsicDefect {A H : Finset P}
+    (hA : Arc (L := L) A) (hdisj : Disjoint A H) (hD : 1 ≤ intrinsicDefect (L := L) A) :
+    ((A.card / 2 : ℕ) : ℤ) ≤ scaledDefect (L := L) A H := by
+  have hmono := scaledDefect_mono_holes (L := L) hA hdisj (Finset.empty_subset H)
+  rw [← half_mul_intrinsicDefect] at hmono
+  exact (le_mul_of_one_le_right (by positivity) hD).trans hmono
+
+/-- If the intrinsic defect of an arc is zero, then its scaled defect is `floor (|A|/2) - 1` times
+the number of prescribed holes on exactly one secant.  Every covered point outside the arc then
+has index one or `floor (|A|/2)`, and holes of the second kind contribute nothing. -/
+theorem scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero {A H : Finset P}
+    (hA : Arc (L := L) A) (hdisj : Disjoint A H) (hD : intrinsicDefect (L := L) A = 0) :
+    scaledDefect (L := L) A H =
+      (((A.card / 2 : ℕ) : ℤ) - 1) *
+        (H.filter fun y => pointIndex (L := L) A y = 1).card := by
+  classical
+  have hzero : scaledDefect (L := L) A ∅ = 0 := by
+    rw [← half_mul_intrinsicDefect, hD, mul_zero]
+  have hindex :=
+    ((scaledDefect_eq_zero_iff (L := L) hA (Finset.disjoint_empty_right A)).mp hzero).1
+  have hsubset : (H.filter fun y => pointIndex (L := L) A y = 1) ⊆
+      H.filter fun y => 0 < pointIndex (L := L) A y := by
+    intro y hy
+    obtain ⟨hyH, hyone⟩ := Finset.mem_filter.mp hy
+    exact Finset.mem_filter.mpr ⟨hyH, by omega⟩
+  rw [scaledDefect_eq_half_mul_intrinsicDefect_add_sum (L := L) hdisj, hD, mul_zero, zero_add,
+    ← Finset.sum_subset hsubset]
+  · rw [Finset.sum_congr rfl (g := fun _ => ((A.card / 2 : ℕ) : ℤ) - 1)
+      (fun y hy => by rw [(Finset.mem_filter.mp hy).2, Nat.cast_one]),
+      Finset.sum_const, nsmul_eq_mul, mul_comm]
+  · intro y hy hynotone
+    obtain ⟨hyH, hypos⟩ := Finset.mem_filter.mp hy
+    have hyA : y ∉ A := fun hyA => Finset.disjoint_left.mp hdisj hyA hyH
+    have hycovered : y ∈ coveredRequired (L := L) A ∅ := by
+      refine Finset.mem_filter.mpr ⟨Finset.mem_sdiff.mpr ⟨Finset.mem_univ y, ?_⟩, hypos⟩
+      simpa using hyA
+    rcases hindex y hycovered with hone | hhalf
+    · exact absurd (Finset.mem_filter.mpr ⟨hyH, hone⟩) hynotone
+    · rw [hhalf, sub_self]
+
+/-- The discrete defect gap.  Let `A` be an arc with at least four points in a finite projective
+plane, let `H` be any set of points disjoint from `A`, and let `m = floor (|A|/2)`.  The scaled
+defect of `A` with prescribed holes `H` is either zero or at least `m - 1`. -/
+theorem scaledDefect_eq_zero_or_half_sub_one_le {A H : Finset P}
+    (hA : Arc (L := L) A) (hdisj : Disjoint A H) (hcard : 4 ≤ A.card) :
+    scaledDefect (L := L) A H = 0 ∨
+      ((A.card / 2 : ℕ) : ℤ) - 1 ≤ scaledDefect (L := L) A H := by
+  classical
+  rcases (intrinsicDefect_nonneg (L := L) hA (by omega)).eq_or_lt with hD | hD
+  · have hformula :=
+      scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero (L := L) hA hdisj hD.symm
+    rcases Nat.eq_zero_or_pos (H.filter fun y => pointIndex (L := L) A y = 1).card with
+      hnone | hsome
+    · left
+      rw [hformula, hnone, Nat.cast_zero, mul_zero]
+    · right
+      rw [hformula]
+      exact le_mul_of_one_le_right (by omega) (by exact_mod_cast hsome)
+  · right
+    have hhalf := half_le_scaledDefect_of_one_le_intrinsicDefect (L := L) hA hdisj hD
+    omega
 
 end DefectGap
 
@@ -656,9 +830,9 @@ theorem even_completeOutside_zeroDefect_order_spectrum {A H : Finset P} {n : ℕ
     simp only [hchoosePred]
     exact hnat
 
-/-- For odd arc size, zero defect and a prescribed hole set of conic cardinality force the three
-orders in the manuscript's odd equality spectrum.  The proof uses only the hole cardinality, not
-coordinates or nonsingularity. -/
+/-- For odd arc size `k`, zero defect and any prescribed hole set of cardinality `q+1` force one of
+the three orders `k-1`, `choose(k-1,2)-1`, and `choose(k-1,2)`.  The proof uses only the hole
+cardinality, not coordinates or nonsingularity. -/
 theorem odd_completeOutside_zeroDefect_order_spectrum {A H : Finset P} {n : ℕ}
     (hcomplete : CompleteOutside (L := L) A H)
     (hH : H.card = PlaneOrder P L + 1)
@@ -1159,6 +1333,14 @@ theorem odd_standardConic_zeroDefect_charTwo_order [CharP K 2]
 end ExceptionalCandidate
 
 #print axioms scaledDefect_eq_zero_or_half_sub_two_le
+#print axioms half_dvd_six_mul_choose_four
+#print axioms half_mul_intrinsicDefect
+#print axioms scaledDefect_eq_half_mul_intrinsicDefect_add_sum
+#print axioms intrinsicDefect_nonneg
+#print axioms scaledDefect_mono_holes
+#print axioms half_le_scaledDefect_of_one_le_intrinsicDefect
+#print axioms scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero
+#print axioms scaledDefect_eq_zero_or_half_sub_one_le
 #print axioms even_affine_equality_roots_arithmetic
 #print axioms completeAffine_equality_order
 #print axioms odd_equality_formula_spectrum

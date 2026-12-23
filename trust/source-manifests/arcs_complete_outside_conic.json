@@ -81,10 +81,10 @@
       "sha256": "e8c2bacdf93f05be2e1c9e3682de247e0d3bc844758db1faa7510f1a97c1477f"
     },
     {
-      "bytes": 17250,
+      "bytes": 17225,
       "module": "ProjectiveCap.Sym2ConicBridge",
       "path": "ProjectiveCap/Sym2ConicBridge.lean",
-      "sha256": "e4c763c56136c1e1d339aeba19df5c7944ec46cd65e98e98a1b088cda7edfa26"
+      "sha256": "be61eda7439d0caf7de6e897c9c71977659cea4378159359f705865bf1c473a3"
     },
     {
       "bytes": 4396,
@@ -141,10 +141,10 @@
       "sha256": "ab613792d038a60765c7dae7be8749e71564179b7667776a138101617e2bd53e"
     },
     {
-      "bytes": 49697,
+      "bytes": 59317,
       "module": "RelativeConicArcs.EqualityConsequences",
       "path": "RelativeConicArcs/EqualityConsequences.lean",
-      "sha256": "5cc5aa67a378a2953c033fa916775e6dfcb55558c9b2e5711b10237b06f97cb4"
+      "sha256": "81d885e8e089a9848d6d883eb8a55fa734337f988028026ade76a2de9ce519dd"
     },
     {
       "bytes": 1854,
@@ -243,10 +243,10 @@
       "sha256": "875aa9f878c70760d43235278dca88bd19fb3c90412c6c647812e46d5ffa5901"
     },
     {
-      "bytes": 4173,
+      "bytes": 4774,
       "module": "RelativeConicArcs.Gates.ArcsCompleteOutsideConic",
       "path": "RelativeConicArcs/Gates/ArcsCompleteOutsideConic.lean",
-      "sha256": "66b874155504bfc641b30c19898b4a69c049da30392a9ff6b8178d5cfacc77ee"
+      "sha256": "7e0f670295f0423e8b7dc2f10d64bf69633320a567ea8c280a69b2be551ec151"
     },
     {
       "bytes": 4437,

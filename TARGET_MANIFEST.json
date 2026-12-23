@@ -1591,10 +1591,10 @@
       "sha256": "ab613792d038a60765c7dae7be8749e71564179b7667776a138101617e2bd53e"
     },
     {
-      "bytes": 49697,
+      "bytes": 59317,
       "module": "RelativeConicArcs.EqualityConsequences",
       "path": "RelativeConicArcs/EqualityConsequences.lean",
-      "sha256": "5cc5aa67a378a2953c033fa916775e6dfcb55558c9b2e5711b10237b06f97cb4"
+      "sha256": "81d885e8e089a9848d6d883eb8a55fa734337f988028026ade76a2de9ce519dd"
     },
     {
       "bytes": 1854,
@@ -1777,10 +1777,10 @@
       "sha256": "6ecd6472b9c6cef6e4cc21c99d74be3cef054fdadf381d397a63778b9aea2405"
     },
     {
-      "bytes": 4173,
+      "bytes": 4774,
       "module": "RelativeConicArcs.Gates.ArcsCompleteOutsideConic",
       "path": "RelativeConicArcs/Gates/ArcsCompleteOutsideConic.lean",
-      "sha256": "66b874155504bfc641b30c19898b4a69c049da30392a9ff6b8178d5cfacc77ee"
+      "sha256": "7e0f670295f0423e8b7dc2f10d64bf69633320a567ea8c280a69b2be551ec151"
     },
     {
       "bytes": 2847,

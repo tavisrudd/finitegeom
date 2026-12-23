@@ -118,13 +118,20 @@ terminals = [
   "RelativeConicArcs.even_completeOutside_zeroDefect_order_spectrum",
   "RelativeConicArcs.exists_secantDeletionSet",
   "RelativeConicArcs.first_secant_moment",
+  "RelativeConicArcs.half_le_scaledDefect_of_one_le_intrinsicDefect",
+  "RelativeConicArcs.half_mul_intrinsicDefect",
+  "RelativeConicArcs.intrinsicDefect_nonneg",
   "RelativeConicArcs.linesAboveUncoveredThreshold_eq_secants",
   "RelativeConicArcs.odd_completeOutside_zeroDefect_order_spectrum",
   "RelativeConicArcs.odd_standardConic_zeroDefect_charTwo_order",
   "RelativeConicArcs.pointIndex_le_half_card",
+  "RelativeConicArcs.scaledDefect_eq_half_mul_intrinsicDefect_add_sum",
+  "RelativeConicArcs.scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero",
   "RelativeConicArcs.scaledDefect_eq_remainders",
   "RelativeConicArcs.scaledDefect_eq_zero_iff",
+  "RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_one_le",
   "RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_two_le",
+  "RelativeConicArcs.scaledDefect_mono_holes",
   "RelativeConicArcs.second_secant_moment",
   "RelativeConicArcs.stability_bound",
   "RelativeConicArcs.stabilizes_iff_stabilizes_ordinaryUncovered",
@@ -306,6 +313,21 @@ gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.half_le_scaledDefect_of_one_le_intrinsicDefect"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.half_mul_intrinsicDefect"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.intrinsicDefect_nonneg"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.linesAboveUncoveredThreshold_eq_secants"
 gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
@@ -326,6 +348,16 @@ gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.scaledDefect_eq_half_mul_intrinsicDefect_add_sum"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.scaledDefect_eq_remainders"
 gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
@@ -336,7 +368,17 @@ gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 
 [[terminal]]
+declaration = "RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_one_le"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
 declaration = "RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_two_le"
+gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
+expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
+
+[[terminal]]
+declaration = "RelativeConicArcs.scaledDefect_mono_holes"
 gates = ["RelativeConicArcs.Gates.ArcsCompleteOutsideConic"]
 expected_axioms = ["Classical.choice", "Quot.sound", "propext"]
 

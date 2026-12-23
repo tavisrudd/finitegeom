@@ -12,7 +12,8 @@ import RelativeConicArcs.UncoveredLocusReconstruction
 # Verification boundary for arcs complete outside a prescribed conic
 
 This import-only module checks the formal results used by the manuscript on arcs complete outside
-a prescribed conic.  It covers the defect and capacity bounds, complete-affine specialization,
+a prescribed conic.  It covers the defect and capacity bounds, the splitting of the defect into an
+intrinsic integer and a hole contribution, the discrete defect gap, complete-affine specialization,
 projective averaging, additive asymptotics, uncovered-locus reconstruction, matching-design
 rigidity, characteristic-two equality exclusion, the elementary evaluation obstruction, and the
 small-field results derived without the external order-16 certificate package.
@@ -56,6 +57,13 @@ is therefore outside this gate.
 #print axioms RelativeConicArcs.exists_secantDeletionSet
 
 #print axioms RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_two_le
+#print axioms RelativeConicArcs.half_mul_intrinsicDefect
+#print axioms RelativeConicArcs.scaledDefect_eq_half_mul_intrinsicDefect_add_sum
+#print axioms RelativeConicArcs.intrinsicDefect_nonneg
+#print axioms RelativeConicArcs.scaledDefect_mono_holes
+#print axioms RelativeConicArcs.half_le_scaledDefect_of_one_le_intrinsicDefect
+#print axioms RelativeConicArcs.scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero
+#print axioms RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_one_le
 #print axioms RelativeConicArcs.completeAffine_equality_order
 #print axioms RelativeConicArcs.even_completeOutside_zeroDefect_order_spectrum
 #print axioms RelativeConicArcs.odd_completeOutside_zeroDefect_order_spectrum

@@ -21,6 +21,12 @@ record each gate, its terminal declarations, and expected axiom sets;
 
 - `trust/` contains the claim boundaries, terminal ledgers, and reproducible
   axiom audit.
+- `trust/manifests/arcs_complete_outside_conic.json` content-addresses
+  the boundary for arcs complete outside a prescribed conic, including the
+  defect identity and its discrete gap, the averaging bounds, the small-order
+  witnesses, and the game-free order-eleven residual dictionary.  The
+  matching-packing bounds and the exhaustive order-sixteen families are not
+  part of it.
 - `trust/manifests/ame_lu.json` content-addresses the stabilizer-AME rigidity
   boundary: the stabilizer dictionary and exact shortening, the arbitrary-arity
   diagonal-axis theorem, the transition atlases and intertwining criterion, the

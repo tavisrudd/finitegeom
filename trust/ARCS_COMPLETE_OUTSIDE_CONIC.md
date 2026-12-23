@@ -7,8 +7,8 @@ classification definitions, and the kernel-checked step and reduction semantics.
 
 The exhaustive order-sixteen transition, row, and leaf families are absent from
 this repository.  They are distributed by the separately pinned
-`finitegeom-q16-certificates` package, which depends on this library in one
-direction.  That package supplies the exhaustive classification and proves the
+`finitegeom-q16-certificates` package, which imports Mathlib only.  A downstream
+paper bridge combines it with this library.  The certificate package supplies the
 exact order-sixteen exclusion and the value of the completion threshold; the
 boundary exported here proves the two-sided bound alone.
 
@@ -162,13 +162,20 @@ Source and candidate bytes are recorded in
 - `RelativeConicArcs.even_completeOutside_zeroDefect_order_spectrum`
 - `RelativeConicArcs.exists_secantDeletionSet`
 - `RelativeConicArcs.first_secant_moment`
+- `RelativeConicArcs.half_le_scaledDefect_of_one_le_intrinsicDefect`
+- `RelativeConicArcs.half_mul_intrinsicDefect`
+- `RelativeConicArcs.intrinsicDefect_nonneg`
 - `RelativeConicArcs.linesAboveUncoveredThreshold_eq_secants`
 - `RelativeConicArcs.odd_completeOutside_zeroDefect_order_spectrum`
 - `RelativeConicArcs.odd_standardConic_zeroDefect_charTwo_order`
 - `RelativeConicArcs.pointIndex_le_half_card`
+- `RelativeConicArcs.scaledDefect_eq_half_mul_intrinsicDefect_add_sum`
+- `RelativeConicArcs.scaledDefect_eq_half_sub_one_mul_card_of_intrinsicDefect_eq_zero`
 - `RelativeConicArcs.scaledDefect_eq_remainders`
 - `RelativeConicArcs.scaledDefect_eq_zero_iff`
+- `RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_one_le`
 - `RelativeConicArcs.scaledDefect_eq_zero_or_half_sub_two_le`
+- `RelativeConicArcs.scaledDefect_mono_holes`
 - `RelativeConicArcs.second_secant_moment`
 - `RelativeConicArcs.stability_bound`
 - `RelativeConicArcs.stabilizes_iff_stabilizes_ordinaryUncovered`
