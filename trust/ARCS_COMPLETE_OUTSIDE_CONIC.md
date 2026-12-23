@@ -1,16 +1,16 @@
 # Arcs complete outside a prescribed conic: library boundary
 
 This boundary records the library accompanying the manuscript
-*Arcs complete outside a prescribed conic*: the reusable plane geometry, the
-asymptotic and averaging arguments, the small-field witnesses, the order-sixteen
-classification definitions, and the kernel-checked step and reduction semantics.
+*Arcs complete outside a prescribed conic*: the incidence geometry of arcs with
+prescribed holes, the defect identity and its consequences, the asymptotic and
+averaging arguments, and the exact small-order values.
 
 The exhaustive order-sixteen transition, row, and leaf families are absent from
 this repository.  They are distributed by the separately pinned
-`finitegeom-q16-certificates` package, which imports Mathlib only.  A downstream
-paper bridge combines it with this library.  The certificate package supplies the
+`finitegeom-q16-certificates` package, which depends on this library in one
+direction.  That package supplies the exhaustive classification and proves the
 exact order-sixteen exclusion and the value of the completion threshold; the
-boundary exported here proves the two-sided bound alone.
+closure exported here proves the two-sided bound alone.
 
 The exact project-local closure is rooted at
 `RelativeConicArcs.Gates.ArcsCompleteOutsideConic`
@@ -92,34 +92,52 @@ and consists of:
 ## Formal correspondence
 
 The closure develops arcs of a projective plane that are complete outside a
-prescribed conic: an arc is relatively complete when every point off the conic
-lies on one of its secants, and the threshold in question is the least size at
-which such an arc exists over a field of given order.
+prescribed conic: such an arc is disjoint from the conic, and every point outside
+the arc and the conic lies on one of its secants.  The threshold in question is
+the least size of such an arc over a field of given order.
 
-It carries the averaging argument bounding the threshold in terms of a hypothesis
-imported from the literature, the matching and clique packing combinatorics
-behind the concurrence deficiency estimates, the explicit small-order witnesses
-and their normalizations, and the parametrized-hole validity predicate together
-with the conic parametrization and icosahedral adjacency of the order-eleven
-residual analysis.
+The terminals cover the secant moments, the defect identity for arbitrary
+prescribed holes with its equality criterion, and the coverage and stability
+bounds.  They split the scaled defect into a multiple of an integer that depends
+only on the arc and a contribution from the holes, and they prove that for an
+arc of size `k >= 4` the scaled defect is zero or at least `floor(k/2) - 1`.
+Further terminals give lower bounds for the threshold and their additive
+asymptotic form, the complete-affine case, the reconstruction of an arc from its
+uncovered locus, the matchings formed by concurrent secants with exact counts at
+zero defect, the possible plane orders at zero defect, and evaluation
+obstructions for linear systems and ternary quadratics.
 
-The two-player formulation of hole localization is deliberately outside this
-boundary.  The validity predicate and the residual dictionary are exported in
-their game-free form, and the game terminals, the game-side hole localization,
-and the projective cap game are not part of the closure.
+The averaging argument bounds the threshold by the size of an ordinary complete
+arc when that size is at most the field order; one of its terminals takes the
+existence of a small complete arc, known from the literature, as a hypothesis.
+Checked witnesses and the lower bounds give the exact threshold at orders five,
+eight, nine, and eleven.
 
-The order-sixteen threshold value itself is not proved here.  This boundary
-proves the two-sided bound; the exact value follows from the exhaustive
-classification distributed by the external certificate package named above.
+The closure also contains modules that are not represented among the terminals:
+the coding interpretation of the order-eleven witness, the parametrized-hole
+validity predicate, and the identification of the order-eleven residual conflict
+graph with the icosahedral graph.  The residual results are stated without
+games.  General lemmas on finite building games are in the closure because the
+residual analysis uses their conflict-graph definitions.  The projective cap game
+and the game-theoretic form of hole localization are not in the closure.
+
+The matching-packing bounds and the order-thirteen, seventeen, and nineteen
+witnesses belong to the separate boundary described in
+`trust/ARCS_COMPLETE_OUTSIDE_CONIC_ADDITIONS.md`.
+
+The order-sixteen threshold value itself is not proved here.  The declaration
+`RelativeConicArcs.Examples.rhoC_GF16_bounds` of the closure, which is not a
+terminal, places it between eight and nine; the exact value follows from the
+exhaustive classification distributed by the certificate package named above.
 
 ## Trust boundary
 
-Every terminal is a kernel proof.  The closure contains no user axiom, unsafe
-declaration, admitted proof, native evaluation, or imported external certificate
-data, and the trust registry permits no axiom in this area.  The hypothesis
-imported from the literature enters as an explicit hypothesis of the statements
-that consume it rather than as an assumption of the development, so a consumer
-reads it directly from the terminal it appears in.
+Every terminal is a kernel proof, and finite checks use kernel reduction.  The
+closure contains no user axiom, unsafe declaration, admitted proof, or native
+evaluation, and it does not depend on an external certificate package.  The trust
+registry permits no axiom in this area beyond the standard ones listed below.  The
+hypothesis taken from the literature is an explicit hypothesis of the terminal
+that uses it.
 
 The observed axiom set of every terminal below is contained in `Classical.choice`, `Quot.sound`, `propext`.
 Source and candidate bytes are recorded in

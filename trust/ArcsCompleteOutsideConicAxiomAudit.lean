@@ -3,11 +3,12 @@ import RelativeConicArcs.Gates.ArcsCompleteOutsideConic
 /-!
 # Axiom audit for the Arcs boundary
 
-This audit prints the axioms of the terminals exported with the
-boundary for arcs complete outside a prescribed conic: the averaging and
-packing bounds, the small-order witnesses and their normalizations, the
-step and reduction semantics, and the game-free order-eleven residual
-dictionary.
+This audit prints the axioms of the terminals exported with the boundary for
+arcs complete outside a prescribed conic: the defect identity and its discrete
+gap, the finite, asymptotic, and averaging bounds, the complete-affine case, the
+uncovered-locus reconstruction, the concurrence and equality results, the
+evaluation obstruction, the certificate checker, and the exact values at orders
+five, eight, nine, and eleven.
 -/
 
 #print axioms RelativeConicArcs.Averaging.exists_completeOutside_of_completeArc
